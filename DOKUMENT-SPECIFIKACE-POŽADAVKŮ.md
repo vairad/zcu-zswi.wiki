@@ -16,7 +16,10 @@ Popište původ systému a jeho kontext.  Například jestli jde o dalšího čl
 ## 2.2	Funkce produktu
 Popište hlavní funkce softwarového produktu (stačí obecný přehled např. „příprava a tisk faktur“). Uveďte funkce tak, aby jejich soupis byl přehledný pro každého čtenáře dokumentu. Připojte obrázek hlavních skupin požadavků a vztahů mezi nimi (diagram datových toků, diagram případů užití, diagram tříd).
 ## 2.3	Třídy uživatelů
-Popište třídy uživatelů, které budou produkt používat, a jejich hlavní vlastnosti.
+NÁSTŘEL:
+* pacient - sedí a čumí
+* zdravotník - umí nasadit přístroje a ovládat program, zorientuje se v zobrazovaných datech
+* technik - stará se o zprovoznění systému
 ## 2.4	Provozní prostředí
 Popište prostředí, ve kterém systém poběží – včetně hardwaru, typu a verze operačního systému, zeměpisného umístění uživatelů, serverů a databází. Uveďte seznam všech softwarových komponent a systémů, se kterými musí systém spolupracovat.
 ## 2.5	Omezení návrhu a implementace
