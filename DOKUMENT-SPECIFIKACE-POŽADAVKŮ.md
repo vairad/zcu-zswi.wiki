@@ -59,10 +59,10 @@ Popište požadavky, které se zabývají možnými ztrátami, škodami anebo zr
 Popište všechny požadavky na bezpečnost, integritu, a důvěrnost přístupu k systému datům, která systém zpracovává nebo vytváří (např.: „každý uživatel si hned po přihlášení musí změnit heslo“). 
 ## 5.3	Kvalitativní parametry
 Popište jakékoli kvalitativní požadavky, na kterých zákazníkům záleží. Požadavky musí být konkrétní, měřitelné a ověřitelné. Všechny parametry rozdělte podle priority.
-•	požadavky na snadnost používání -  např. doba potřebná pro zaškolení obyčejného uživatele, doba trvání konkrétní úlohy apod.
-•	požadavky na spolehlivost - průměrná doba mezi haváriemi apod.)
-•	požadavky na robustnost (doba opravy po havárii apod.
-•	požadavky na udržovatelnost - snadnosti údržby systému po jeho uvedení do provozu. – např. programátorská konvence (odsazování, způsob pojmenování tříd a metod), programy pro údržbu, verzování apod.
+* požadavky na snadnost používání -  např. doba potřebná pro zaškolení obyčejného uživatele, doba trvání konkrétní úlohy apod.
+* požadavky na spolehlivost - průměrná doba mezi haváriemi apod.)
+* požadavky na robustnost (doba opravy po havárii apod.
+* požadavky na udržovatelnost - snadnosti údržby systému po jeho uvedení do provozu. – např. programátorská konvence (odsazování, způsob pojmenování tříd a metod), programy pro údržbu, verzování apod.
 # 6.	Ostatní požadavky
 Popište libovolné další požadavky, na které v ostatních částech specifikace nezbylo místo, např. právní požadavky, požadavky na lokalizaci, provoz, správa a údržba systému,…
 ## Dodatek A: Slovníček
