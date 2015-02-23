@@ -16,10 +16,7 @@ Popište původ systému a jeho kontext.  Například jestli jde o dalšího čl
 ## 2.2	Funkce produktu
 Popište hlavní funkce softwarového produktu (stačí obecný přehled např. „příprava a tisk faktur“). Uveďte funkce tak, aby jejich soupis byl přehledný pro každého čtenáře dokumentu. Připojte obrázek hlavních skupin požadavků a vztahů mezi nimi (diagram datových toků, diagram případů užití, diagram tříd).
 ## 2.3	Třídy uživatelů
-NÁSTŘEL:
-* pacient - sedí a čumí
-* zdravotník - umí nasadit přístroje a ovládat program, zorientuje se v zobrazovaných datech
-* technik - stará se o zprovoznění systému
+Popište třídy uživatelů, které budou produkt používat, a jejich hlavní vlastnosti.
 ## 2.4	Provozní prostředí
 Popište prostředí, ve kterém systém poběží – včetně hardwaru, typu a verze operačního systému, zeměpisného umístění uživatelů, serverů a databází. Uveďte seznam všech softwarových komponent a systémů, se kterými musí systém spolupracovat.
 ## 2.5	Omezení návrhu a implementace
@@ -59,10 +56,10 @@ Popište požadavky, které se zabývají možnými ztrátami, škodami anebo zr
 Popište všechny požadavky na bezpečnost, integritu, a důvěrnost přístupu k systému datům, která systém zpracovává nebo vytváří (např.: „každý uživatel si hned po přihlášení musí změnit heslo“). 
 ## 5.3	Kvalitativní parametry
 Popište jakékoli kvalitativní požadavky, na kterých zákazníkům záleží. Požadavky musí být konkrétní, měřitelné a ověřitelné. Všechny parametry rozdělte podle priority.
-* požadavky na snadnost používání -  např. doba potřebná pro zaškolení obyčejného uživatele, doba trvání konkrétní úlohy apod.
-* požadavky na spolehlivost - průměrná doba mezi haváriemi apod.)
-* požadavky na robustnost (doba opravy po havárii apod.
-* požadavky na udržovatelnost - snadnosti údržby systému po jeho uvedení do provozu. – např. programátorská konvence (odsazování, způsob pojmenování tříd a metod), programy pro údržbu, verzování apod.
+•	požadavky na snadnost používání -  např. doba potřebná pro zaškolení obyčejného uživatele, doba trvání konkrétní úlohy apod.
+•	požadavky na spolehlivost - průměrná doba mezi haváriemi apod.)
+•	požadavky na robustnost (doba opravy po havárii apod.
+•	požadavky na udržovatelnost - snadnosti údržby systému po jeho uvedení do provozu. – např. programátorská konvence (odsazování, způsob pojmenování tříd a metod), programy pro údržbu, verzování apod.
 # 6.	Ostatní požadavky
 Popište libovolné další požadavky, na které v ostatních částech specifikace nezbylo místo, např. právní požadavky, požadavky na lokalizaci, provoz, správa a údržba systému,…
 ## Dodatek A: Slovníček
