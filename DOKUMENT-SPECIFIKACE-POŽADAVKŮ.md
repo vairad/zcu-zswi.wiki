@@ -1,5 +1,7 @@
 # 1.	Úvod
 ## 1.1	Předmět specifikace
+Jedná se o nový program pro získání, zpracování, ukládání a vizualizaci dat získaných pomocí E-health senzoru pro platformu Arduino.
+
 Popište softwarový produkt, jehož požadavky se tato specifikace zabývá. Uveďte číslo verze. Pokud se specifikace týká jen části systému, tuto část zřetelně vymezte.
 ## 1.2	Typografické konvence, 
 Popište textové styly, způsob vyznačování nebo důležitější notace. Uveďte například, jestli se priorita obecných požadavků vztahuje i na všechny odvozené podrobné požadavky, nebo jestli má mít každý funkční požadavek svou vlastní prioritu.
