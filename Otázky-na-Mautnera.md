@@ -10,5 +10,7 @@
  - požadavky na spolehlivost
  - požadavky na robustnost
  - požadavky na udržovatelnost
+* Uživatelské rozhraní
+* Snímat všechna data najednou / jen některá
 
 # Vyřešené
