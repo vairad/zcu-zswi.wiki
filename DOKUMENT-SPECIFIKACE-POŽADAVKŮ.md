@@ -6,37 +6,42 @@ Popište softwarový produkt, jehož požadavky se tato specifikace zabývá. Uv
 ## 1.2	Typografické konvence, 
 Popište textové styly, způsob vyznačování nebo důležitější notace. Uveďte například, jestli se priorita obecných požadavků vztahuje i na všechny odvozené podrobné požadavky, nebo jestli má mít každý funkční požadavek svou vlastní prioritu.
 ## 1.3	Cílové publikum, návod ke čtení
+tým, zadavatel, správce laboratoře, cvičící, přednášející
+
 Uveďte seznam čtenářů, pro které je specifikace určena. Popište rozdělení zbytku specifikace.
 ## 1.4	Rozsah projektu
+Aplikace bude sloužit jako demonstrace využití informatiky v medicíně např. při Dni otevřených dveří na FAV. Dále umožní zpracovávat zaznamenaná naměřená data např. k vědeckým účelům.
+
 Stručně popište specifikovaný software a jeho účel. Popište vztah systému k firemním cílům, podnikatelským strategiím. Jestliže máte vizi a rozsah projektu popsané jiným dokumentem, pouze se na něj odkažte. Pokud se jedná o specifikaci další verze inkrementálně vyvíjeného systému, popište také konkrétní rozsah této verze (podmnožiny dlouhodobé strategické vize dokumentu).
 ## 1.5	Odkazy
 Zde uveďte úplný seznam dokumentů citovaných nebo odkazovaných v tomto DSP. Anotace všech dokumentů by měla být ve standardním formátu. Jedna možnost: Autoři (pokud jsou v dokumentu uvedeni), název, datum vydání a vydavatel. Pokud to není zřejmé, je třeba také uvést, odkud lze dokument získat (nejlépe URL). Pokud je odkazů velké množství, lze je uvést v příloze.
  
 # 2.	Obecný popis
 ## 2.1	Kontext systému
-Nový systém, existuje Androidí moc jednoduchý, pracuje s E-health senzorem
+Nový systém, existuje aplikace pro Android, ta je moc jednoduchá, pracuje s E-health senzorem
 Základní diagram komponent
 
 Popište původ systému a jeho kontext.  Například jestli jde o dalšího člena rodiny produktů, náhradu existující aplikace, či úplně nový produkt. Pokud specifikace popisuje komponentu většího systému, jak tato komponenta do celkového systému zapadá. Nakreslete jednoduchý diagram znárodňující hlavní komponenty systému, vztahy mezi podsystémy a externí rozhraní. 
 ## 2.2	Funkce produktu
-Získání dat z Arduina, jejich vizualizace a zaznamenání. Klasifikace EKG sygnálu.
+Získání dat z Arduina, jejich vizualizace a zaznamenání. Klasifikace EKG signálu.
 
 Popište hlavní funkce softwarového produktu (stačí obecný přehled např. „příprava a tisk faktur“). Uveďte funkce tak, aby jejich soupis byl přehledný pro každého čtenáře dokumentu. Připojte obrázek hlavních skupin požadavků a vztahů mezi nimi (diagram datových toků, diagram případů užití, diagram tříd).
 ## 2.3	Třídy uživatelů
-pacient - sedí a čumí
-technik - zapojit a zprovoznit diagnostikovat problém
-obsluha - zapnutí, ovládání, rozumí datům
+
+programátor, vědec (použije získaná data v .csv souborech)
+laici, studenti, žáci (prohlíží záznamy o měření - vizualizovaná data)
 
 Popište třídy uživatelů, které budou produkt používat, a jejich hlavní vlastnosti.
 ## 2.4	Provozní prostředí
-C/C++, QT, Arduino, E-health senzor, sobory -> tabulkový editor,
+C/C++, QT, Arduino, E-health senzor, soubory -> tabulkový editor,
+ZČU (Den otevřených dveří, laboratoř)
 Zaměpisně? Kolektivem?...
 
 Popište prostředí, ve kterém systém poběží – včetně hardwaru, typu a verze operačního systému, zeměpisného umístění uživatelů, serverů a databází. Uveďte seznam všech softwarových komponent a systémů, se kterými musí systém spolupracovat.
 ## 2.5	Omezení návrhu a implementace
 Popište libovolné faktory, které omezují možnosti vývojářů, a důvody těchto omezení (konkrétní technologie, programovací jazyky, typy webových prohlížečů, formáty pro výměnu dat apod.)
 ## 2.6	Uživatelská dokumentace 
-Návod k použití. P
+Návod k použití.
 Uveďte seznam všech součástí uživatelské dokumentace, která se bude se systémem dodávat (uživatelské manuály, online nápověda, průvodci, atd.)
 ## 2.7	Předpoklady a závislosti
 
@@ -66,12 +71,13 @@ Víc oken
  - zjednodušené informace o senzorech (dlaždice)
  - stavová řádka
 * speciální pro konkrétní senzor
-
+2 možnosti zobrazení - pro demonstraci a pro záznam naměřených dat
+Možnost nastavení snímání po určitý čas (např. 2 minuty)
 
 Popište logické vlastnosti každého z uživatelských rozhraní, které systém potřebuje (např. odkazy na GUI standardy; standardy týkající se fontů, obrázků, ovládacích prvků; možnosti rozlišení obrazovky, standardní tlačítka, která se mají objevit na každé obrazovce; klávesové zkratky; pravidla pro zobrazení zpráv; pravidla ohledně lokalizace softwaru; pomůcky pro postižené apod.)
 ## 4.2	Hardwarová rozhraní
-Verze E-health senzoru.
-Verze Arduino desky
+E-health version 2 - senzory: EKG, GSR, teplota, akcelerometr, okysličení a puls
+Arduino UNO
 
 Popište vlastnosti každého hardwarového rozhraní mezi softwarovými a hardwarovými komponentami systému (např. seznam podporovaných zařízení, datová a řídící rozhraní, použité komunikační protokoly apod.)
 ## 4.3	Softwarová rozhraní
@@ -90,6 +96,9 @@ Uveďte konkrétní požadavky na výkon jednotlivých funkcí systému a vysvě
 Popište požadavky, které se zabývají možnými ztrátami, škodami anebo zraněními, k nimž by používáním systému mohlo dojít. Uveďte všechna bezpečnostní opatření nebo akce, jež je třeba provést, a všechny potenciálně nebezpečné akce, kterým je třeba zabránit. Uveďte seznam bezpečnostních certifikací, předpisů a nařízení, kterým musí systém odpovídat. (příklad bezpečnostního požadavku:“ pokud teplota přesáhne 80 C, systém spustí záložní chlazení“).
 Popište všechny požadavky na bezpečnost, integritu, a důvěrnost přístupu k systému datům, která systém zpracovává nebo vytváří (např.: „každý uživatel si hned po přihlášení musí změnit heslo“). 
 ## 5.3	Kvalitativní parametry
+
+* snadné použití a intuitivní ovládání v režimu zobrazení pro demonstraci
+
 Popište jakékoli kvalitativní požadavky, na kterých zákazníkům záleží. Požadavky musí být konkrétní, měřitelné a ověřitelné. Všechny parametry rozdělte podle priority.
 *	požadavky na snadnost používání -  např. doba potřebná pro zaškolení obyčejného uživatele, doba trvání konkrétní úlohy apod.
 *	požadavky na spolehlivost - průměrná doba mezi haváriemi apod.)
@@ -102,5 +111,3 @@ Popište libovolné další požadavky, na které v ostatních částech specifi
 Zde uveďte a vysvětlete všechny termíny, zkratky atd., které jsou zapotřebí pro správnou interpretaci DSP.
 ## Dodatek B: Analytické modely
 Zde dle okolností uveďte nebo odkazujte na související analytické modely (diagramy datových toků, diagramy tříd, ERA digramy ad.)
-## Dodatek C: Seznam úkolů
-Tato část slouží jako průběžně aktualizovaný seznam otevřených požadavků, které se musí dokončit. V požadavcích mohou chybět informace, čeká se na rozhodnutí, na prověření funkcionality komponenty třetí strany ad. 
