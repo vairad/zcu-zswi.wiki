@@ -18,8 +18,10 @@ Zde uveďte úplný seznam dokumentů citovaných nebo odkazovaných v tomto DSP
  
 # 2.	Obecný popis
 ## 2.1	Kontext systému
-Nový systém, existuje aplikace pro Android, ta je moc jednoduchá, pracuje s E-health senzorem
-Základní diagram komponent
+Nový systém, sice existuje aplikace pro Android, ale ta je moc jednoduchá.
+
+* Pracuje s E-health senzorem
+* Základní diagram komponent
 
 Popište původ systému a jeho kontext.  Například jestli jde o dalšího člena rodiny produktů, náhradu existující aplikace, či úplně nový produkt. Pokud specifikace popisuje komponentu většího systému, jak tato komponenta do celkového systému zapadá. Nakreslete jednoduchý diagram znárodňující hlavní komponenty systému, vztahy mezi podsystémy a externí rozhraní. 
 ## 2.2	Funkce produktu
@@ -28,14 +30,13 @@ Získání dat z Arduina, jejich vizualizace a zaznamenání. Klasifikace EKG si
 Popište hlavní funkce softwarového produktu (stačí obecný přehled např. „příprava a tisk faktur“). Uveďte funkce tak, aby jejich soupis byl přehledný pro každého čtenáře dokumentu. Připojte obrázek hlavních skupin požadavků a vztahů mezi nimi (diagram datových toků, diagram případů užití, diagram tříd).
 ## 2.3	Třídy uživatelů
 
-programátor, vědec (použije získaná data v .csv souborech)
-laici, studenti, žáci (prohlíží záznamy o měření - vizualizovaná data)
+* programátor, vědec (použije získaná data v .csv souborech)
+* laici, studenti, žáci (prohlíží záznamy o měření - vizualizovaná data)
 
 Popište třídy uživatelů, které budou produkt používat, a jejich hlavní vlastnosti.
 ## 2.4	Provozní prostředí
-C/C++, QT, Arduino, E-health senzor, soubory -> tabulkový editor,
-ZČU (Den otevřených dveří, laboratoř)
-Zaměpisně? Kolektivem?...
+* C/C++, QT, Arduino, E-health senzory, soubory -> tabulkový editor,...
+* ZČU (Den otevřených dveří, laboratoř)
 
 Popište prostředí, ve kterém systém poběží – včetně hardwaru, typu a verze operačního systému, zeměpisného umístění uživatelů, serverů a databází. Uveďte seznam všech softwarových komponent a systémů, se kterými musí systém spolupracovat.
 ## 2.5	Omezení návrhu a implementace
@@ -71,18 +72,18 @@ Víc oken
  - zjednodušené informace o senzorech (dlaždice)
  - stavová řádka
 * speciální pro konkrétní senzor
-2 možnosti zobrazení - pro demonstraci a pro záznam naměřených dat
-Možnost nastavení snímání po určitý čas (např. 2 minuty)
+* 2 možnosti zobrazení - pro demonstraci a pro záznam naměřených dat
+* Možnost nastavení snímání po určitý čas (např. 2 minuty)
 
 Popište logické vlastnosti každého z uživatelských rozhraní, které systém potřebuje (např. odkazy na GUI standardy; standardy týkající se fontů, obrázků, ovládacích prvků; možnosti rozlišení obrazovky, standardní tlačítka, která se mají objevit na každé obrazovce; klávesové zkratky; pravidla pro zobrazení zpráv; pravidla ohledně lokalizace softwaru; pomůcky pro postižené apod.)
 ## 4.2	Hardwarová rozhraní
-E-health version 2 - senzory: EKG, GSR, teplota, akcelerometr, okysličení a puls
-Arduino UNO
+* E-health version 2 - senzory: EKG, GSR, teplota, akcelerometr, okysličení a puls
+* Arduino UNO
 
 Popište vlastnosti každého hardwarového rozhraní mezi softwarovými a hardwarovými komponentami systému (např. seznam podporovaných zařízení, datová a řídící rozhraní, použité komunikační protokoly apod.)
 ## 4.3	Softwarová rozhraní
-C/C++ (Qt) - "libovolný" operační systém
-Knihovna E-health senzoru
+* C/C++ (Qt) - "libovolný" operační systém
+* Knihovna E-health senzoru
 
 Popište rozhraní mezi vyvíjeným softwarem a konkrétními verzemi dalších softwarových komponent, například databází, OS, knihoven, integrovaných komponent, ad. Popište princip komunikace, zprávy, data a řídící signály, které si systém s těmito komponentami vyměňuje. Popište sdílená data. Uveďte služby, na kterých závisí externí softwarové komponenty.
 ## 4.4	Komunikační rozhraní
