@@ -1,23 +1,17 @@
 # 1.	Úvod
 ## 1.1	Předmět specifikace
-Jedná se o nový program pro získání, zpracování, ukládání a vizualizaci dat získaných pomocí E-health senzoru pro platformu Arduino.
+Jedná se o specifikaci nového systému získání biologických dat od pacienta. Tento systém bude využívat Arduino s E-health senzorem k získání dat a desktopovou aplikaci, pomocí které se bude ovládat hardware a zpracovávat data.
 
-Popište softwarový produkt, jehož požadavky se tato specifikace zabývá. Uveďte číslo verze. Pokud se specifikace týká jen části systému, tuto část zřetelně vymezte.
 ## 1.2	Typografické konvence
 Dále v textu bude pro kombinaci Arduina s E-health senzorem používáno pouze označení Arduino.
 
-Popište textové styly, způsob vyznačování nebo důležitější notace. Uveďte například, jestli se priorita obecných požadavků vztahuje i na všechny odvozené podrobné požadavky, nebo jestli má mít každý funkční požadavek svou vlastní prioritu.
 ## 1.3	Cílové publikum, návod ke čtení
-tým, zadavatel, správce laboratoře, cvičící, přednášející
+Tato specifikace slouží k popisu celého projektu. Primárně slouží jako dohoda mezi zadavatelem a týmem.
 
-Uveďte seznam čtenářů, pro které je specifikace určena. Popište rozdělení zbytku specifikace.
 ## 1.4	Rozsah projektu
 Aplikace bude sloužit jako demonstrace využití informatiky v medicíně např. při Dni otevřených dveří na FAV. Dále umožní pohodlně zaznamenávat naměřená data např. k vědeckým účelům.
 
-Stručně popište specifikovaný software a jeho účel. Popište vztah systému k firemním cílům, podnikatelským strategiím. Jestliže máte vizi a rozsah projektu popsané jiným dokumentem, pouze se na něj odkažte. Pokud se jedná o specifikaci další verze inkrementálně vyvíjeného systému, popište také konkrétní rozsah této verze (podmnožiny dlouhodobé strategické vize dokumentu).
 ## 1.5	Odkazy
-
-Zde uveďte úplný seznam dokumentů citovaných nebo odkazovaných v tomto DSP. Anotace všech dokumentů by měla být ve standardním formátu. Jedna možnost: Autoři (pokud jsou v dokumentu uvedeni), název, datum vydání a vydavatel. Pokud to není zřejmé, je třeba také uvést, odkud lze dokument získat (nejlépe URL). Pokud je odkazů velké množství, lze je uvést v příloze.
  
 # 2.	Obecný popis
 ## 2.1	Kontext systému
