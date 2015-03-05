@@ -15,43 +15,49 @@ Aplikace bude sloužit jako demonstrace využití informatiky v medicíně např
  
 # 2.	Obecný popis
 ## 2.1	Kontext systému
-Jedná se o nový systém, který bude využívat Arduino pro práci na osobním počítači. Existuje aplikace pro Android, která je pro potřeby analýzy dat příliš jednoduchá.
+Jedná se o nový systém. Již existuje jednoduchá aplikace pro Android, která postrádá možnost zpracovávat data a podrobnost zobrazení je nedostačující. V tomto systému nahradíme zařízení s os Android standardním počítačem vhodnější aplikací. A upravíme standardní program por odesílání dat z Arduina. 
 
-* Základní diagram komponent
+![Základní diagram použití](https://cloud.githubusercontent.com/assets/8919044/6486052/739b539e-c288-11e4-9b12-84f853623088.png)
 
-Popište původ systému a jeho kontext.  Například jestli jde o dalšího člena rodiny produktů, náhradu existující aplikace, či úplně nový produkt. Pokud specifikace popisuje komponentu většího systému, jak tato komponenta do celkového systému zapadá. Nakreslete jednoduchý diagram znárodňující hlavní komponenty systému, vztahy mezi podsystémy a externí rozhraní. 
 ## 2.2	Funkce produktu
-Bezdrátové získání dat z Arduina, jejich vizualizace a zaznamenání. Klasifikace EKG signálu.
+* bezdrátové získání dat z Arduina
+* vizualizace dat
+* zaznamenání dat
+* klasifikace EKG signálu
 
-Popište hlavní funkce softwarového produktu (stačí obecný přehled např. „příprava a tisk faktur“). Uveďte funkce tak, aby jejich soupis byl přehledný pro každého čtenáře dokumentu. Připojte obrázek hlavních skupin požadavků a vztahů mezi nimi (diagram datových toků, diagram případů užití, diagram tříd).
 ## 2.3	Třídy uživatelů
 * PACIENT - osoba, na které jsou umístěny měřící přístroje.
 * LAIK - osoba, která nemusí zcela rozumět problematice, ale z aplikace pochopí výsledky dat s jednoduchou nápovědou dokáže pacientovi nasadit senzory
 * ODBORNÍK - osoba, která rozumí problematice a využije podrobného zobrazení zaznamenaných dat, nebo aplikaci využije pouze pro zaznamenání dat, dokáže nasadit pacientovi senzory
 
-Popište třídy uživatelů, které budou produkt používat, a jejich hlavní vlastnosti.
 ## 2.4	Provozní prostředí
-* QT, C/C++, Arduino, E-health senzory, soubory -> tabulkový editor,...
-* ZČU (Den otevřených dveří, laboratoř)
+Provozní prostředí se liší pro platformu s GUI aplikací a Arduino.
+Na Arduino jsou následující požadavky:
+* Arduino UNO
+* E-health senzor v 2.0
+* Bluetooth
 
-Popište prostředí, ve kterém systém poběží – včetně hardwaru, typu a verze operačního systému, zeměpisného umístění uživatelů, serverů a databází. Uveďte seznam všech softwarových komponent a systémů, se kterými musí systém spolupracovat.
+Na desktop jsou následující požadavky:
+* Bluetooth
+* podpora frameworku Qt
+* možnost zápisu na lokální disk
+* nezávislý na platformě
+
+Aplikace je primárně vyvíjena pro prezentaci práce na FAV.
+
 ## 2.5	Omezení návrhu a implementace
 Aplikace pro komponentu Arduino je omezena velikostí programové paměti zařízení (32Kb). 
 
-
-Popište libovolné faktory, které omezují možnosti vývojářů, a důvody těchto omezení (konkrétní technologie, programovací jazyky, typy webových prohlížečů, formáty pro výměnu dat apod.)
 ## 2.6	Uživatelská dokumentace 
 Uživatelské dokumentace bude obsahovat:
-* Návod k použití systému
-* Návod k správnému umístění senzorů
-* API k použití aplikace pro Arduino ??????????????????????????????????????????????
+* návod k použití systému
+* návod k správnému umístění senzorů
+* návod k instalaci jednotlivých částí systému
+* popis API k použití aplikace pro Arduino ??????????????????????????????????????????????
 
-
-Uveďte seznam všech součástí uživatelské dokumentace, která se bude se systémem dodávat (uživatelské manuály, online nápověda, průvodci, atd.)
 ## 2.7	Předpoklady a závislosti
+Nezávislost na platformě je předpokládána z použití frameworku Qt, je ale možné, že díky využití specifických funkcí a konsturkcí se systém vyhraní pouze k provozu na os Windows.
 
-
-Uveďte všechny známé předpoklady, které mohou ovlivnit požadavky v tomto dokumentu (např. plánované komponenty získané od jiných dodavatelů). Pokud jsou tyto předpoklady nepravdivé (nesdílené, či mění se), dojde k problémům, některé předpoklady mohou být pro projekt rizikové. Popište také všechny závislosti projektu na vnějších okolnostech, na které nemáte přímý vliv.
 # 3.	Funkce systému
 
 Tato šablona je uspořádána podle funkcí sytému, funkční požadavky však můžete třídit i jiným způsobem. Popis funkčních požadavků bude tvořit většinu DSP. Požadavky specifikujte tak podrobně, aby jejich popis postačoval jak pro návrh systému, tak pro otestování systému na shodu s požadavkem.
