@@ -1,3 +1,12 @@
+#Obsah
+* [[1 Úvod|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#1----Úvod]]
+* [[2 Obecný popis|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#2----obecný-popis]]
+* [[3 Funkce systému|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#1----funkce-systému]]
+* [[4 Požadavky na vnější rozhraní|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#4----požadavky-na-vnější-rozhraní]]
+* [[5 Další parametrické (mimofunkční) požadavky|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#5----další-parametrické-mimofunkční-požadavky]]
+* [[6 Ostatní požadavky|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#6----ostatní-požadavky]]
+
+
 # 1.	Úvod
 ## 1.1	Předmět specifikace
 Jedná se o specifikaci nového systému získání biologických dat od pacienta. Tento systém bude využívat Arduino s E-health senzorem k získání dat a desktopovou aplikaci, pomocí které se bude ovládat hardware a zpracovávat data.
