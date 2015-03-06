@@ -1,7 +1,7 @@
 #Obsah
 * [[1 Úvod|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#1----Úvod]]
 * [[2 Obecný popis|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#2----obecný-popis]]
-* [[3 Funkce systému|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#1----funkce-systému]]
+* [[3 Funkce systému|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#3----funkce-systému]]
 * [[4 Požadavky na vnější rozhraní|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#4----požadavky-na-vnější-rozhraní]]
 * [[5 Další parametrické (mimofunkční) požadavky|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#5----další-parametrické-mimofunkční-požadavky]]
 * [[6 Ostatní požadavky|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#6----ostatní-požadavky]]
@@ -96,30 +96,42 @@ priorita VYSOKÁ
 * POŽADAVEK-3: ovládání právě snímaných dat (zpráva do Arduina)
 * POŽADAVEK-4: ovládání začátku a konce snímání (zpráva do Arduina)
 
-## 3.2	Modul PROMOTION
-### 3.2.1	Popis a priorita
+## 3.3	Modul PROMOTION
+### 3.3.1	Popis a priorita
 Jedná se o šablonu uživatelského rozhraní vhodnou pro prezentaci systému široké veřejnosti.
 priorita STŘEDNÍ
-### 3.2.2	Události a odpovědi
+### 3.3.2	Události a odpovědi
 
-### 3.2.3	 Funkční požadavky
+### 3.3.3	 Funkční požadavky
 * POŽADAVEK-1: základní zobrazení získaných dat
 * POŽADAVEK-2: snadné a intuitivní uživatelské ovládání právě snímaných dat
 * POŽADAVEK-3: snadné a intuitivní uživatelské ovládání začátku a konce snímání
 * POŽADAVEK-4: robustnost aplikace
 
-## 3.2	Modul SCIENCE
-### 3.2.1	Popis a priorita
+## 3.4	Modul SCIENCE
+### 3.4.1	Popis a priorita
 Jedná se o šablonu uživatelského rozhraní vhodnou pro záznam a detailní zobrazení naměřených hodnot.
 priorita STŘEDNÍ
-### 3.2.2	Události a odpovědi
+### 3.4.2	Události a odpovědi
 
-### 3.2.3	 Funkční požadavky
+### 3.4.3	 Funkční požadavky
 * POŽADAVEK-1: základní zobrazení získaných dat
 * POŽADAVEK-2: snadné a intuitivní uživatelské ovládání právě snímaných dat
 * POŽADAVEK-3: snadné a intuitivní uživatelské ovládání začátku a konce snímání
 * POŽADAVEK-4: robustnost aplikace
-* POŽADAVEK-4: detail konkrétního senzoru
+* POŽADAVEK-5: detail konkrétního senzoru
+
+## 3.5 	Rozpoznávání EKG
+### 3.5.1	Popis a priorita
+Jedná se o část systému, která se stará o vyhodnocování přijímaného srdečního signálu a o upozorňování na případné anomálie
+priorita VYSOKÁ
+
+### 3.5.2	Události a odpovědi
+
+### 3.5.3	Funkční požadavky
+* POŽADAVEK-1: Analyzování přijímaného signálu a vyhodnocování anomálií
+* POŽADAVEK-2: Jednoznačné a přehledné zobrazování vyhodnocení signálu
+
 
 # 4.	Požadavky na vnější rozhraní
 ## 4.1	Uživatelská rozhraní
