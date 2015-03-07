@@ -9,13 +9,13 @@
 
 # 1.	Úvod
 ## 1.1	Předmět specifikace
-Jedná se o specifikaci nového systému získání biologických dat od pacienta. Tento systém bude využívat Arduino s E-health senzorem k získání dat a desktopovou aplikaci, pomocí které se bude ovládat hardware a zpracovávat data.
+Předmětem specifikace je nový systém pro získání biologických dat od pacienta. Tento systém bude využívat platformu Arduino s e-Health senzorem k získání dat a desktopovou aplikaci, pomocí které se bude ovládat hardware a zpracovávat přijatá data.
 
 ## 1.2	Typografické konvence
-Dále v textu bude pro kombinaci Arduina s E-health senzorem používáno pouze označení Arduino.
+Dále v textu bude pro kombinaci Arduina s e-Health senzorem používáno pouze označení Arduino.
 
 ## 1.3	Cílové publikum, návod ke čtení
-Tato specifikace slouží k popisu celého projektu. Primárně slouží jako dohoda mezi zadavatelem a týmem.
+Tato specifikace slouží k popisu celého projektu. Primárně slouží jako dohoda mezi zadavatelem Ing. Pavlem  Mautnerem, Ph.D. a týmem. Další osobou, které je tento dokument určen, je přednášející a cvičící předmětu KIV/ZSWI Ing. Roman  Mouček, Ph.D. 
 
 ## 1.4	Rozsah projektu
 Aplikace bude sloužit jako demonstrace využití informatiky v medicíně např. při Dni otevřených dveří na FAV. Dále umožní pohodlně zaznamenávat naměřená data např. k vědeckým účelům.
@@ -24,7 +24,7 @@ Aplikace bude sloužit jako demonstrace využití informatiky v medicíně např
  
 # 2.	Obecný popis
 ## 2.1	Kontext systému
-Jedná se o nový systém. Již existuje jednoduchá aplikace pro Android, která postrádá možnost zpracovávat data a podrobnost zobrazení je nedostačující. V tomto systému nahradíme zařízení s os Android standardním počítačem vhodnější aplikací. A upravíme standardní program por odesílání dat z Arduina. 
+Jedná se o nový systém. Již existuje jednoduchá aplikace pro Android, ta však postrádá možnost zpracovávat data a podrobnost zobrazení je nedostačující. V našem systému nahradíme zařízení s OS Android standardním počítačem, pro nějž připravíme vhodnější aplikaci. Kromě toho upravíme standardní program pro odesílání dat z Arduina. 
 
 ![Základní diagram použití](https://cloud.githubusercontent.com/assets/8919044/6486052/739b539e-c288-11e4-9b12-84f853623088.png)
 
@@ -35,9 +35,9 @@ Jedná se o nový systém. Již existuje jednoduchá aplikace pro Android, kter�
 * klasifikace EKG signálu
 
 ## 2.3	Třídy uživatelů
-* PACIENT - osoba, na které jsou umístěny měřící přístroje.
-* LAIK - osoba, která nemusí zcela rozumět problematice, ale z aplikace pochopí výsledky dat s jednoduchou nápovědou dokáže pacientovi nasadit senzory
-* ODBORNÍK - osoba, která rozumí problematice a využije podrobného zobrazení zaznamenaných dat, nebo aplikaci využije pouze pro zaznamenání dat, dokáže nasadit pacientovi senzory
+* PACIENT - osoba, na které jsou umístěny měřící přístroje. Může hrát zároveň roli LAIKA, nebo ODBORNÍKA.
+* LAIK - osoba, jež nemusí zcela rozumět problematice, ale z aplikace pochopí výsledky dat. S jednoduchou nápovědou dokáže pacientovi nasadit senzory.
+* ODBORNÍK - osoba, která rozumí problematice a využije podrobného zobrazení zaznamenaných dat, případně data pomocí aplikace pouze zaznamená. Dokáže nasadit pacientovi senzory.
 
 ## 2.4	Provozní prostředí
 Provozní prostředí se liší pro platformu s GUI aplikací a Arduino.
@@ -55,21 +55,19 @@ Na desktop jsou následující požadavky:
 Aplikace je primárně vyvíjena pro prezentaci práce na FAV.
 
 ## 2.5	Omezení návrhu a implementace
-Aplikace pro komponentu Arduino je omezena velikostí programové paměti zařízení (32Kb). 
+Aplikace pro komponentu Arduino je omezena velikostí programové paměti zařízení (32kB). 
 
 ## 2.6	Uživatelská dokumentace 
-Uživatelské dokumentace bude obsahovat:
+Uživatelská dokumentace bude obsahovat:
 * návod k použití systému
 * návod k správnému umístění senzorů
 * návod k instalaci jednotlivých částí systému
 * popis API k použití aplikace pro Arduino ??????????????????????????????????????????????
 
 ## 2.7	Předpoklady a závislosti
-Nezávislost na platformě je předpokládána z použití frameworku Qt, je ale možné, že díky využití specifických funkcí a konsturkcí se systém vyhraní pouze k provozu na os Windows.
+Nezávislost na platformě je předpokládána z použití frameworku Qt, je ale možné, že díky využití specifických funkcí a konstrukcí se systém vyhraní pouze k provozu na OS Windows.
 
 # 3.	Funkce systému
-
-Tato šablona je uspořádána podle funkcí sytému, funkční požadavky však můžete třídit i jiným způsobem. Popis funkčních požadavků bude tvořit většinu DSP. Požadavky specifikujte tak podrobně, aby jejich popis postačoval jak pro návrh systému, tak pro otestování systému na shodu s požadavkem.
 
 ## 3.1	Odesílání dat z Arduina
 ### 3.1.1	Popis a priorita
@@ -86,10 +84,10 @@ Tato funkce bude reagovat na požadavek z aplikace, které senzory má začít v
 	
 ## 3.2	Příjem naměřených dat
 ### 3.2.1	Popis a priorita
-Jedná se o část systému, která se stará o příjem dat naměřených .
+Jedná se o část systému, která se stará o příjem naměřených dat.
 priorita VYSOKÁ
 ### 3.2.2	Události a odpovědi
-
+Přijatá data aplikace vizualizuje nebo umožní jejich uložení. Uživatel bude moci nastavit, které senzory bude aplikace přijímat, a začátek a konec snímání.
 ### 3.2.3	 Funkční požadavky
 * POŽADAVEK-1: příjem dat z Arduina pomocí BT.
 * POŽADAVEK-2: základní zobrazení/uložení získaných dat
@@ -101,7 +99,7 @@ priorita VYSOKÁ
 Jedná se o šablonu uživatelského rozhraní vhodnou pro prezentaci systému široké veřejnosti.
 priorita STŘEDNÍ
 ### 3.3.2	Události a odpovědi
-
+Vizualizace přijatých dat z Arduina.
 ### 3.3.3	 Funkční požadavky
 * POŽADAVEK-1: základní zobrazení získaných dat
 * POŽADAVEK-2: snadné a intuitivní uživatelské ovládání právě snímaných dat
@@ -120,6 +118,7 @@ priorita STŘEDNÍ
 * POŽADAVEK-3: snadné a intuitivní uživatelské ovládání začátku a konce snímání
 * POŽADAVEK-4: robustnost aplikace
 * POŽADAVEK-5: detail konkrétního senzoru
+* POŽADAVEK-6: přehledné uložení naměřených dat do formátu .csv pro další zpracování
 
 ## 3.5 	Rozpoznávání EKG
 ### 3.5.1	Popis a priorita
@@ -127,15 +126,16 @@ Jedná se o část systému, která se stará o vyhodnocování přijímaného s
 priorita VYSOKÁ
 
 ### 3.5.2	Události a odpovědi
-
+Po zapojení senzoru pro snímání EKG a přijetí signálu aplikace vyhodnotí získaná data a zobrazí nebo je zaznamená do souboru.
 ### 3.5.3	Funkční požadavky
 * POŽADAVEK-1: Analyzování přijímaného signálu a vyhodnocování anomálií
 * POŽADAVEK-2: Jednoznačné a přehledné zobrazování vyhodnocení signálu
+* POŽADAVEK-3: Možnost ukládání dat do formátu .csv
 
 
 # 4.	Požadavky na vnější rozhraní
 ## 4.1	Uživatelská rozhraní
-Víc oken
+Více oken
 * hlavní okno správa systému
  - zjednodušené informace o senzorech (dlaždice)
  - stavová řádka
@@ -143,21 +143,17 @@ Víc oken
 * 2 možnosti zobrazení - pro demonstraci a pro záznam naměřených dat
 * Možnost nastavení snímání po určitý čas (např. 2 minuty)
 
-Popište logické vlastnosti každého z uživatelských rozhraní, které systém potřebuje (např. odkazy na GUI standardy; standardy týkající se fontů, obrázků, ovládacích prvků; možnosti rozlišení obrazovky, standardní tlačítka, která se mají objevit na každé obrazovce; klávesové zkratky; pravidla pro zobrazení zpráv; pravidla ohledně lokalizace softwaru; pomůcky pro postižené apod.)
 ## 4.2	Hardwarová rozhraní
 * E-health version 2.0 - senzory: EKG, GSR, teplota, akcelerometr, okysličení a puls
 * Arduino UNO
 
-Popište vlastnosti každého hardwarového rozhraní mezi softwarovými a hardwarovými komponentami systému (např. seznam podporovaných zařízení, datová a řídící rozhraní, použité komunikační protokoly apod.)
 ## 4.3	Softwarová rozhraní
 * C/C++ (Qt) - "libovolný" operační systém
 * Knihovna E-health senzoru
 
-Popište rozhraní mezi vyvíjeným softwarem a konkrétními verzemi dalších softwarových komponent, například databází, OS, knihoven, integrovaných komponent, ad. Popište princip komunikace, zprávy, data a řídící signály, které si systém s těmito komponentami vyměňuje. Popište sdílená data. Uveďte služby, na kterých závisí externí softwarové komponenty.
 ## 4.4	Komunikační rozhraní
-BT, ukládané soubory
+Bluetooth, ukládané soubory ve formátu .csv
 
-Popište požadavky na všechny komunikační funkce, které bude systém používat (e-mail, webový prohlížeč, protokoly, elektronické formuláře, ad.). Popište formát pro výměnu zpráv, zabezpečení komunikačních kanálů, šifrování, přenosové rychlosti, synchronizační mechanismy.
 # 5.	Další parametrické (mimofunkční) požadavky
 ## 5.1	Výkonnostní požadavky
 Uveďte konkrétní požadavky na výkon jednotlivých funkcí systému a vysvětlete důvody, které k nim vedly. Buďte co nejpřesnější (např. „na jednouživatelském PC s procesorem Intel Pentium Core 2 Duo o taktovací frekvenci 3,16 GHz a OS Windows XP s alespoň 60% volných systémových prostředků bude 95% databázových dotazů do registru vyřízeno do dvou sekund) 
