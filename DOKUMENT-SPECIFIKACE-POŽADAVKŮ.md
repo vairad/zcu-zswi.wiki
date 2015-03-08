@@ -26,7 +26,7 @@ Aplikace bude sloužit jako demonstrace využití informatiky v medicíně např
 ## 2.1	Kontext systému
 Jedná se o nový systém. Již existuje jednoduchá aplikace pro Android, ta však postrádá možnost zpracovávat data a podrobnost zobrazení je nedostačující. V našem systému nahradíme zařízení s OS Android standardním počítačem, pro nějž připravíme vhodnější aplikaci. Kromě toho upravíme standardní program pro odesílání dat z Arduina. 
 
-![Základní diagram použití](https://cloud.githubusercontent.com/assets/8919044/6486052/739b539e-c288-11e4-9b12-84f853623088.png)
+![Základní diagram použití](https://cloud.githubusercontent.com/assets/8919044/6547943/ab1607ca-c5e8-11e4-9d5d-d39dd32174ee.png)
 
 ## 2.2	Funkce produktu
 * bezdrátové získání dat z Arduina
