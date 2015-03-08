@@ -62,7 +62,7 @@ Uživatelská dokumentace bude obsahovat:
 * návod k použití systému
 * návod k správnému umístění senzorů
 * návod k instalaci jednotlivých částí systému
-* popis API k použití aplikace pro Arduino ??????????????????????????????????????????????
+* popis API k použití aplikace pro Arduino
 
 ## 2.7	Předpoklady a závislosti
 Nezávislost na platformě je předpokládána z použití frameworku Qt, je ale možné, že díky využití specifických funkcí a konstrukcí se systém vyhraní pouze k provozu na OS Windows.
@@ -79,8 +79,9 @@ Tato funkce bude reagovat na požadavek z aplikace, které senzory má začít v
 
 ### 3.1.3	 Funkční požadavky
 * POŽADAVEK-1: komunikace pomocí BT	
-* POŽADAVEK-2: ovládání právě snímaných dat (zpráva z PC)
+* POŽADAVEK-2: získání dat ze senzorů
 * POŽADAVEK-3: ovládání začátku a konce snímání (zpráva z PC)
+* POŽADAVEK-4: ovládání právě snímaných dat (zpráva z PC)
 	
 ## 3.2	Příjem naměřených dat
 ### 3.2.1	Popis a priorita
@@ -137,10 +138,10 @@ Po zapojení senzoru pro snímání EKG a přijetí signálu aplikace vyhodnotí
 ## 4.1	Uživatelská rozhraní
 Více oken
 * hlavní okno správa systému
- - zjednodušené informace o senzorech (dlaždice)
+ - zjednodušené informace o senzorech ("dlaždicové zobrazení")
  - stavová řádka
 * speciální pro konkrétní senzor
-* 2 možnosti zobrazení - pro demonstraci a pro záznam naměřených dat
+* 2 možnosti zobrazení - pro demonstraci a pro záznam naměřených dat viz Funkce programu [[3.3|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#33--modul-promotion]] a [[3.4|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#34--modul-science]]
 * Možnost nastavení snímání po určitý čas (např. 2 minuty)
 
 ## 4.2	Hardwarová rozhraní
@@ -148,31 +149,37 @@ Více oken
 * Arduino UNO
 
 ## 4.3	Softwarová rozhraní
-* C/C++ (Qt) - "libovolný" operační systém
+* C/C++
+* Knihovna Qt
 * Knihovna E-health senzoru
 
 ## 4.4	Komunikační rozhraní
-Bluetooth, ukládané soubory ve formátu .csv
+* Bluetooth
+* ukládané soubory ve formátu .csv
 
 # 5.	Další parametrické (mimofunkční) požadavky
 ## 5.1	Výkonnostní požadavky
-Uveďte konkrétní požadavky na výkon jednotlivých funkcí systému a vysvětlete důvody, které k nim vedly. Buďte co nejpřesnější (např. „na jednouživatelském PC s procesorem Intel Pentium Core 2 Duo o taktovací frekvenci 3,16 GHz a OS Windows XP s alespoň 60% volných systémových prostředků bude 95% databázových dotazů do registru vyřízeno do dvou sekund) 
+Zatím neomezeno
+ 
 ## 5.2	Bezpečnostní požadavky
-Popište požadavky, které se zabývají možnými ztrátami, škodami anebo zraněními, k nimž by používáním systému mohlo dojít. Uveďte všechna bezpečnostní opatření nebo akce, jež je třeba provést, a všechny potenciálně nebezpečné akce, kterým je třeba zabránit. Uveďte seznam bezpečnostních certifikací, předpisů a nařízení, kterým musí systém odpovídat. (příklad bezpečnostního požadavku:“ pokud teplota přesáhne 80 C, systém spustí záložní chlazení“).
-Popište všechny požadavky na bezpečnost, integritu, a důvěrnost přístupu k systému datům, která systém zpracovává nebo vytváří (např.: „každý uživatel si hned po přihlášení musí změnit heslo“). 
-## 5.3	Kvalitativní parametry
+Aplikace musí být odolná proti pádu. A data bude ukládat průběžně.
 
-* snadné použití a intuitivní ovládání v režimu zobrazení pro demonstraci
+Zabezpečení dat a přístupu aplikace bude realizováno na úrovni přístupu k zařízení. Nebude zpracováno žádné softwarové zabezpečení.
 
-Popište jakékoli kvalitativní požadavky, na kterých zákazníkům záleží. Požadavky musí být konkrétní, měřitelné a ověřitelné. Všechny parametry rozdělte podle priority.
-*	požadavky na snadnost používání -  např. doba potřebná pro zaškolení obyčejného uživatele, doba trvání konkrétní úlohy apod.
-*	požadavky na spolehlivost - průměrná doba mezi haváriemi apod.)
-*	požadavky na robustnost (doba opravy po havárii apod.
-*	požadavky na udržovatelnost - snadnosti údržby systému po jeho uvedení do provozu. – např. programátorská konvence (odsazování, způsob pojmenování tříd a metod), programy pro údržbu, verzování apod.
+## 5.3 	Kvalitativní parametry
+
+* snadné použití a intuitivní ovládání a nápovědy v režimu zobrazení pro demonstraci
+* snadné pořízení záznamu ze senzorů v režimu vědy
+* odolnost vůči špatným vstupům
 
 # 6.	Ostatní požadavky
-Popište libovolné další požadavky, na které v ostatních částech specifikace nezbylo místo, např. právní požadavky, požadavky na lokalizaci, provoz, správa a údržba systému,…
+????????????????????????????????????????????????????????????
+????????????????????????????????????????????????????????????
+????????????????????????????????????????????????????????????
 ## Dodatek A: Slovníček
 Zde uveďte a vysvětlete všechny termíny, zkratky atd., které jsou zapotřebí pro správnou interpretaci DSP.
 ## Dodatek B: Analytické modely
 Zde dle okolností uveďte nebo odkazujte na související analytické modely (diagramy datových toků, diagramy tříd, ERA digramy ad.)
+## Dodatek C: Návrh GUI
+### Modul PROMOTION
+![obrázek GUI](https://camo.githubusercontent.com/1c81e2c5d80d3e7bd253aaa01dd5e587a0649a1f/687474703a2f2f65666c7961782e636f6d2f6170702f7a7377692f6775692f654865616c74682e706e67)
