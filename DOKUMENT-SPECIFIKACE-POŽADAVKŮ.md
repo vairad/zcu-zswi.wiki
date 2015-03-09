@@ -72,25 +72,25 @@ Nezávislost na platformě je předpokládána z použití frameworku Qt, je ale
 ## 3.1	Odesílání dat z Arduina
 ### 3.1.1	Popis a priorita
 Jedná se o část systému, která bude zajišťovat přenos dat směrem do PC.
-priorita VYSOKÁ
+Priorita VYSOKÁ
 
 ### 3.1.2	Události a odpovědi
 Tato funkce bude reagovat na požadavek z aplikace, které senzory má začít vysílat.
 
 ### 3.1.3	 Funkční požadavky
-* POŽADAVEK-1: komunikace pomocí BT	
+* POŽADAVEK-1: komunikace pomocí Bluetooth	
 * POŽADAVEK-2: získání dat ze senzorů
 * POŽADAVEK-3: ovládání začátku a konce snímání (zpráva z PC)
 * POŽADAVEK-4: ovládání právě snímaných dat (zpráva z PC)
 	
 ## 3.2	Příjem naměřených dat
 ### 3.2.1	Popis a priorita
-Jedná se o část systému, která se stará o příjem naměřených dat.
-priorita VYSOKÁ
+Tato část systému se stará o příjem naměřených dat.
+Priorita VYSOKÁ
 ### 3.2.2	Události a odpovědi
 Přijatá data aplikace vizualizuje nebo umožní jejich uložení. Uživatel bude moci nastavit, které senzory bude aplikace přijímat, a začátek a konec snímání.
 ### 3.2.3	 Funkční požadavky
-* POŽADAVEK-1: příjem dat z Arduina pomocí BT.
+* POŽADAVEK-1: příjem dat z Arduina pomocí Bluetooth
 * POŽADAVEK-2: základní zobrazení/uložení získaných dat
 * POŽADAVEK-3: ovládání právě snímaných dat (zpráva do Arduina)
 * POŽADAVEK-4: ovládání začátku a konce snímání (zpráva do Arduina)
@@ -98,7 +98,7 @@ Přijatá data aplikace vizualizuje nebo umožní jejich uložení. Uživatel bu
 ## 3.3	Modul PROMOTION
 ### 3.3.1	Popis a priorita
 Jedná se o šablonu uživatelského rozhraní vhodnou pro prezentaci systému široké veřejnosti.
-priorita STŘEDNÍ
+Priorita STŘEDNÍ
 ### 3.3.2	Události a odpovědi
 Vizualizace přijatých dat z Arduina.
 ### 3.3.3	 Funkční požadavky
@@ -109,8 +109,8 @@ Vizualizace přijatých dat z Arduina.
 
 ## 3.4	Modul SCIENCE
 ### 3.4.1	Popis a priorita
-Jedná se o šablonu uživatelského rozhraní vhodnou pro záznam a detailní zobrazení naměřených hodnot.
-priorita STŘEDNÍ
+Modul "Science" je šablona uživatelského rozhraní vhodná pro záznam a detailní zobrazení naměřených hodnot.
+Priorita STŘEDNÍ
 ### 3.4.2	Události a odpovědi
 
 ### 3.4.3	 Funkční požadavky
@@ -123,8 +123,8 @@ priorita STŘEDNÍ
 
 ## 3.5 	Rozpoznávání EKG
 ### 3.5.1	Popis a priorita
-Jedná se o část systému, která se stará o vyhodnocování přijímaného srdečního signálu a o upozorňování na případné anomálie
-priorita VYSOKÁ
+Tato část systému se stará o vyhodnocování přijímaného srdečního signálu a o upozorňování na případné anomálie.
+Priorita VYSOKÁ
 
 ### 3.5.2	Události a odpovědi
 Po zapojení senzoru pro snímání EKG a přijetí signálu aplikace vyhodnotí získaná data a zobrazí nebo je zaznamená do souboru.
@@ -151,7 +151,7 @@ Více oken
 ## 4.3	Softwarová rozhraní
 * C/C++
 * Knihovna Qt
-* Knihovna E-health senzoru
+* Knihovna e-Health senzoru
 
 ## 4.4	Komunikační rozhraní
 * Bluetooth
@@ -159,16 +159,18 @@ Více oken
 
 # 5.	Další parametrické (mimofunkční) požadavky
 ## 5.1	Výkonnostní požadavky
-Zatím neomezeno
+Zatím neomezeno.
  
 ## 5.2	Bezpečnostní požadavky
-Aplikace musí být odolná proti pádu. A data bude ukládat průběžně.
+* Odolnost proti pádu aplikace 
+* Průběžné ukládání dat
 
 Zabezpečení dat a přístupu aplikace bude realizováno na úrovni přístupu k zařízení. Nebude zpracováno žádné softwarové zabezpečení.
 
 ## 5.3 	Kvalitativní parametry
 
-* snadné použití a intuitivní ovládání a nápovědy v režimu zobrazení pro demonstraci
+* snadné použití a intuitivní ovládání
+* nápovědy v režimu zobrazení pro demonstraci
 * snadné pořízení záznamu ze senzorů v režimu vědy
 * odolnost vůči špatným vstupům
 
@@ -177,9 +179,9 @@ Zabezpečení dat a přístupu aplikace bude realizováno na úrovni přístupu 
 ????????????????????????????????????????????????????????????
 ????????????????????????????????????????????????????????????
 ## Dodatek A: Slovníček
-Zde uveďte a vysvětlete všechny termíny, zkratky atd., které jsou zapotřebí pro správnou interpretaci DSP.
+Zatím není relevantní.
 ## Dodatek B: Analytické modely
-Zde dle okolností uveďte nebo odkazujte na související analytické modely (diagramy datových toků, diagramy tříd, ERA digramy ad.)
+Zatím není relevantní.
 ## Dodatek C: Návrh GUI
 ### Modul PROMOTION
 ![obrázek GUI](https://camo.githubusercontent.com/1c81e2c5d80d3e7bd253aaa01dd5e587a0649a1f/687474703a2f2f65666c7961782e636f6d2f6170702f7a7377692f6775692f654865616c74682e706e67)
