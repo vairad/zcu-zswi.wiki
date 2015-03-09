@@ -1,7 +1,7 @@
 # Tým
 * VAIS Radek
 * ŠEVČÍK Štěpán
-* TARANTÍKOVÁ Deni
+* TARANTÍKOVÁ Denisa
 * JAROŠ David
 * ZÁRUBA Jakub
 
