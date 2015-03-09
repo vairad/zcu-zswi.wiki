@@ -10,3 +10,4 @@
 
 # Specifikace projektu
 [[Dokument specifikace požadavků|DOKUMENT-SPECIFIKACE-POŽADAVKŮ]]
+[[Dokument specifikace požadavků v 1.0|DOKUMENT-SPECIFIKACE-POŽADAVKŮ/75396f107662839c603df24a849074b9c952c984]]
