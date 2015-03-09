@@ -1,4 +1,4 @@
-#Obsah
+# Obsah
 * [[1 Úvod|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#1----Úvod]]
 * [[2 Obecný popis|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#2----obecný-popis]]
 * [[3 Funkce systému|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#3----funkce-systému]]
@@ -6,6 +6,7 @@
 * [[5 Další parametrické (mimofunkční) požadavky|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#5----další-parametrické-mimofunkční-požadavky]]
 * [[6 Ostatní požadavky|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#6----ostatní-požadavky]]
 
+**Verze dokumentu 1.0**
 
 # 1.	Úvod
 ## 1.1	Předmět specifikace
