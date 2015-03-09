@@ -1,1 +1,2 @@
+* [Vytvoření instalátoru a nasazení Qt aplikace v systému Windows](http://www.davidjaros.cz/zswi/instalator/)
 * [Spojení [Qt + Visual Studio 2013]](http://www.evernote.com/l/Ab92DFoeFUlK77WQs2NAu4r5VEa7ZSeWug8/)
