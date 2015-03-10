@@ -124,13 +124,13 @@ Priorita STŘEDNÍ
 
 ## 3.5 	Rozpoznávání EKG
 ### 3.5.1	Popis a priorita
-Tato část systému se stará o vyhodnocování přijímaného srdečního signálu a o upozorňování na případné anomálie.
+Tato část systému se stará o vyhodnocování přijímaného srdečního signálu.
 Priorita VYSOKÁ
 
 ### 3.5.2	Události a odpovědi
 Po zapojení senzoru pro snímání EKG a přijetí signálu aplikace vyhodnotí získaná data a zobrazí nebo je zaznamená do souboru.
 ### 3.5.3	Funkční požadavky
-* POŽADAVEK-1: Analyzování přijímaného signálu a vyhodnocování anomálií
+* POŽADAVEK-1: Analyzování přijímaného signálu, hledání charakteristických podřetězců v srdečním rytmu
 * POŽADAVEK-2: Jednoznačné a přehledné zobrazování vyhodnocení signálu
 * POŽADAVEK-3: Možnost ukládání dat do formátu .csv
 
