@@ -36,7 +36,7 @@ Jedná se o nový systém. Již existuje jednoduchá aplikace pro Android, ta v�
 * klasifikace EKG signálu
 
 ## 2.3	Třídy uživatelů
-* PACIENT - osoba, na které jsou umístěny měřící přístroje. Může hrát zároveň roli LAIKA, nebo ODBORNÍKA.
+* PACIENT - osoba, na které jsou umístěny měřicí přístroje. Může hrát zároveň roli LAIKA, nebo ODBORNÍKA.
 * LAIK - osoba, jež nemusí zcela rozumět problematice, ale z aplikace pochopí výsledky dat. S jednoduchou nápovědou dokáže pacientovi nasadit senzory.
 * ODBORNÍK - osoba, která rozumí problematice a využije podrobného zobrazení zaznamenaných dat, případně data pomocí aplikace pouze zaznamená. Dokáže nasadit pacientovi senzory.
 
