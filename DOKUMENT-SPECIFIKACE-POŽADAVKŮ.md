@@ -12,13 +12,15 @@
 ## 1.1	Předmět specifikace
 Předmětem specifikace je nový systém pro získání biologických dat od pacienta. Tento systém bude využívat platformu Arduino s e-Health senzorem k získání dat a desktopovou aplikaci, pomocí které se bude ovládat hardware a zpracovávat přijatá data. Aplikace bude sloužit jako demonstrace využití informatiky v medicíně např. při Dni otevřených dveří na FAV. Dále umožní pohodlně zaznamenávat naměřená data např. k vědeckým účelům.
 ## 1.2	Typografické konvence
-Dále v textu bude pro kombinaci Arduina s e-Health senzorem používáno pouze označení Arduino.
+* Dále v textu bude pro kombinaci Arduina s e-Health senzorem používáno pouze označení Arduino.
+* Vysoká priorita: Základní funkce, na kterých aplikace stojí. Jsou nutnou součástí systému.
+* Střední priorita: Důležité funkce, které však nejsou nutnou podmínkou pro správný chod aplikace.
 
 ## 1.3	Cílové publikum, návod ke čtení
 Tato specifikace slouží k popisu celého projektu. Primárně slouží jako dohoda mezi zadavatelem Ing. Pavlem  Mautnerem, Ph.D. a týmem. Další osobou, které je tento dokument určen, je přednášející a cvičící předmětu KIV/ZSWI Ing. Roman  Mouček, Ph.D. 
 
 ## 1.4	Rozsah projektu
-Naším úkolem bude upravit smyčku pro odesílání dat z Arduina do počítače tak, aby šlo nastavit, které senzory se mají začít vysílat, a vytvořit desktopovou aplikaci, která tato data vizualizuje a případně uloží.
+Naším úkolem bude upravit smyčku pro odesílání dat z Arduina do počítače tak, aby šlo nastavit, které senzory se mají začít vysílat, a vytvořit desktopovou aplikaci, která tato data vizualizuje a případně uloží. Aplikace bude také umět analyzovat a klasifikovat přijatý EKG signál.
 
 ## 1.5	Odkazy
  
