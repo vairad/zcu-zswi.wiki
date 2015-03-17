@@ -6,12 +6,11 @@
 * [[5 Další parametrické (mimofunkční) požadavky|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#5----další-parametrické-mimofunkční-požadavky]]
 * [[6 Ostatní požadavky|DOKUMENT-SPECIFIKACE-POŽADAVKŮ#6----ostatní-požadavky]]
 
-**Verze dokumentu 1.0**
+**Verze dokumentu 1.1**
 
 # 1.	Úvod
 ## 1.1	Předmět specifikace
-Předmětem specifikace je nový systém pro získání biologických dat od pacienta. Tento systém bude využívat platformu Arduino s e-Health senzorem k získání dat a desktopovou aplikaci, pomocí které se bude ovládat hardware a zpracovávat přijatá data.
-
+Předmětem specifikace je nový systém pro získání biologických dat od pacienta. Tento systém bude využívat platformu Arduino s e-Health senzorem k získání dat a desktopovou aplikaci, pomocí které se bude ovládat hardware a zpracovávat přijatá data. Aplikace bude sloužit jako demonstrace využití informatiky v medicíně např. při Dni otevřených dveří na FAV. Dále umožní pohodlně zaznamenávat naměřená data např. k vědeckým účelům.
 ## 1.2	Typografické konvence
 Dále v textu bude pro kombinaci Arduina s e-Health senzorem používáno pouze označení Arduino.
 
@@ -19,10 +18,15 @@ Dále v textu bude pro kombinaci Arduina s e-Health senzorem používáno pouze 
 Tato specifikace slouží k popisu celého projektu. Primárně slouží jako dohoda mezi zadavatelem Ing. Pavlem  Mautnerem, Ph.D. a týmem. Další osobou, které je tento dokument určen, je přednášející a cvičící předmětu KIV/ZSWI Ing. Roman  Mouček, Ph.D. 
 
 ## 1.4	Rozsah projektu
-Aplikace bude sloužit jako demonstrace využití informatiky v medicíně např. při Dni otevřených dveří na FAV. Dále umožní pohodlně zaznamenávat naměřená data např. k vědeckým účelům.
+Naším úkolem bude upravit smyčku pro odesílání dat z Arduina do počítače tak, aby šlo nastavit, které senzory se mají začít vysílat, a vytvořit desktopovou aplikaci, která tato data vizualizuje a případně uloží.
 
 ## 1.5	Odkazy
  
+* Arduino http://arduino.cc/en/Main/ArduinoBoardUno
+* eHealth http://www.cooking-hacks.com/documentation/tutorials/ehealth-biometric-sensor-platform-arduino-raspberry-pi-medical
+* Bluetooth http://arduino.cc/en/Main/ArduinoBoardBT
+* Qt http://www.qt.io/qt5-4/
+
 # 2.	Obecný popis
 ## 2.1	Kontext systému
 Jedná se o nový systém. Již existuje jednoduchá aplikace pro Android, ta však postrádá možnost zpracovávat data a podrobnost zobrazení je nedostačující. V našem systému nahradíme zařízení s OS Android standardním počítačem, pro nějž připravíme vhodnější aplikaci. Kromě toho upravíme standardní program pro odesílání dat z Arduina. 
@@ -51,7 +55,7 @@ Na desktop jsou následující požadavky:
 * Bluetooth
 * podpora frameworku Qt
 * možnost zápisu na lokální disk
-* nezávislý na platformě
+* nezávislý na operačním systému
 
 Aplikace je primárně vyvíjena pro prezentaci práce na FAV.
 
@@ -89,14 +93,32 @@ Tato funkce bude reagovat na požadavek z aplikace, které senzory má začít v
 Tato část systému se stará o příjem naměřených dat.
 Priorita VYSOKÁ
 ### 3.2.2	Události a odpovědi
-Přijatá data aplikace vizualizuje nebo umožní jejich uložení. Uživatel bude moci nastavit, které senzory bude aplikace přijímat, a začátek a konec snímání.
+Uživatel bude moci nastavit, které senzory bude aplikace přijímat, a začátek a konec snímání.
 ### 3.2.3	 Funkční požadavky
 * POŽADAVEK-1: příjem dat z Arduina pomocí Bluetooth
-* POŽADAVEK-2: základní zobrazení/uložení získaných dat
-* POŽADAVEK-3: ovládání právě snímaných dat (zpráva do Arduina)
-* POŽADAVEK-4: ovládání začátku a konce snímání (zpráva do Arduina)
+* POŽADAVEK-2: ovládání právě snímaných dat (zpráva do Arduina)
+* POŽADAVEK-3: ovládání začátku a konce snímání (zpráva do Arduina)
 
-## 3.3	Modul PROMOTION
+## 3.2	Vizualizace přijatých dat
+### 3.2.1	Popis a priorita
+Tato část systému má na starost o vizualizaci přijatých dat.
+Priorita VYSOKÁ
+### 3.2.2	Události a odpovědi
+Přijatá data aplikace vizualizuje.
+### 3.2.3	 Funkční požadavky
+* POŽADAVEK-1: základní zobrazení získaných dat
+
+## 3.2	Uložení přijatých dat
+### 3.2.1	Popis a priorita
+Aplikace bude umět přijatá data uložit.
+Priorita VYSOKÁ
+### 3.2.2	Události a odpovědi
+Aplikace uživateli umožní uložení přijatých dat do formátu .csv.
+### 3.2.3	 Funkční požadavky
+* POŽADAVEK-1: uložení získaných dat
+* POŽADAVEK-2: formát uložených dat umožní jejich další zpracování
+
+## 3.3	MODUL PROMOTION
 ### 3.3.1	Popis a priorita
 Jedná se o šablonu uživatelského rozhraní vhodnou pro prezentaci systému široké veřejnosti.
 Priorita STŘEDNÍ
@@ -118,9 +140,8 @@ Priorita STŘEDNÍ
 * POŽADAVEK-1: základní zobrazení získaných dat
 * POŽADAVEK-2: snadné a intuitivní uživatelské ovládání právě snímaných dat
 * POŽADAVEK-3: snadné a intuitivní uživatelské ovládání začátku a konce snímání
-* POŽADAVEK-4: robustnost aplikace
-* POŽADAVEK-5: detail konkrétního senzoru
-* POŽADAVEK-6: přehledné uložení naměřených dat do formátu .csv pro další zpracování
+* POŽADAVEK-4: detail konkrétního senzoru
+* POŽADAVEK-5: přehledné uložení naměřených dat do formátu .csv pro další zpracování
 
 ## 3.5 	Rozpoznávání EKG
 ### 3.5.1	Popis a priorita
@@ -163,8 +184,7 @@ Více oken
 Zatím neomezeno.
  
 ## 5.2	Bezpečnostní požadavky
-* Odolnost proti pádu aplikace 
-* Průběžné ukládání dat
+Systém neohrožuje zdraví uživatele.
 
 Zabezpečení dat a přístupu aplikace bude realizováno na úrovni přístupu k zařízení. Nebude zpracováno žádné softwarové zabezpečení.
 
@@ -173,11 +193,12 @@ Zabezpečení dat a přístupu aplikace bude realizováno na úrovni přístupu 
 * snadné použití a intuitivní ovládání
 * nápovědy v režimu zobrazení pro demonstraci
 * snadné pořízení záznamu ze senzorů v režimu vědy
-* odolnost vůči špatným vstupům
+* odolnost vůči špatným vstupům, "blbuvzdornost"
+* průběžné ukládání dat
 
 # 6.	Ostatní požadavky
 ## Dodatek A: Slovníček
-Zatím není relevantní.
+Charakteristické podřetězce
 ## Dodatek B: Analytické modely
 Zatím není relevantní.
 ## Dodatek C: Návrh GUI
