@@ -13,8 +13,8 @@
 Předmětem specifikace je nový systém pro získání biologických dat od pacienta. Tento systém bude využívat platformu Arduino s e-Health senzorem k získání dat a desktopovou aplikaci, pomocí které se bude ovládat hardware a zpracovávat přijatá data. Aplikace bude sloužit jako demonstrace využití informatiky v medicíně např. při Dni otevřených dveří na FAV. Dále umožní pohodlně zaznamenávat naměřená data např. k vědeckým účelům.
 ## 1.2	Typografické konvence
 * Dále v textu bude pro kombinaci Arduina s e-Health senzorem používáno pouze označení Arduino.
-* Vysoká priorita: Základní funkce, na kterých aplikace stojí. Jsou nutnou součástí systému.
-* Střední priorita: Důležité funkce, které však nejsou nutnou podmínkou pro správný chod aplikace.
+* Funkce s vysokou prioritou: Základní funkce, na kterých aplikace stojí. Jsou nutnou součástí systému.
+* Funkce se střední prioritou: Nemají velký vliv na funkčnost aplikace, zajistí však její uživatelskou přívětivost.
 
 ## 1.3	Cílové publikum, návod ke čtení
 Tato specifikace slouží k popisu celého projektu. Primárně slouží jako dohoda mezi zadavatelem Ing. Pavlem  Mautnerem, Ph.D. a týmem. Další osobou, které je tento dokument určen, je přednášející a cvičící předmětu KIV/ZSWI Ing. Roman  Mouček, Ph.D. 
@@ -200,7 +200,8 @@ Zabezpečení dat a přístupu aplikace bude realizováno na úrovni přístupu 
 
 # 6.	Ostatní požadavky
 ## Dodatek A: Slovníček
-Charakteristické podřetězce
+Charakteristické podřetězce:
+EKG: elektrokardiogram - záznam časové změny elektrického potenciálu způsobeného srdeční aktivitou. 
 ## Dodatek B: Analytické modely
 Zatím není relevantní.
 ## Dodatek C: Návrh GUI
