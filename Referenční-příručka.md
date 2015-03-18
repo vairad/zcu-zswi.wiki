@@ -1,4 +1,8 @@
-#Přenos hodnot mezi Arduinem a desktopem
+# Zapojení senzorů na desku
+![Zapojení senzorů přední strana](http://skin.cdn-libelium.com/frontend/default/cooking/images/catalog/documentation/e_health_v2/e-Health_top_small.png)
+![Zapojení senzorů zadní strana](http://skin.cdn-libelium.com/frontend/default/cooking/images/catalog/documentation/e_health_v2/e-health_diagram_bottom_small.png)
+
+# Přenos hodnot mezi Arduinem a desktopem
 ## Odesílání hodnot z Arduina
 Arduino po spuštění čte hodnoty ze senzorů a následně je odesílá ve formátu:
 
