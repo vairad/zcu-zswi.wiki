@@ -6,9 +6,9 @@
 ## Odesílání hodnot z Arduina
 Arduino po spuštění čte hodnoty ze senzorů a následně je odesílá ve formátu:
 
-`T&<float>#P&<int>#O&<int>#V&<float>#R&<float>#H&<float>#A&<int>\n`
+`[(T&<float>(\tP&<int>)(\tO&<int>)(\tV&<float>)(\tR&<float>)(\tH&<float>)(\tA&<int>)]\n`
 
-Kde každá značka označuje senzorovou hodnotu podle následující tabulky
+Kde každá značka označuje senzorovou hodnotu podle následující tabulky. Kulaté závorky se ve skutečnosti neodesílají ale zde označují, že se (uzavřený celek) odesílá nebo neodesílá podle nastavení.
 
 Značka | Senzor
 --- | ---
