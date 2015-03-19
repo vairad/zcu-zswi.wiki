@@ -199,8 +199,8 @@ Zabezpečení dat a přístupu aplikace bude realizováno na úrovni přístupu 
 
 # 6.	Ostatní požadavky
 ## Dodatek A: Slovníček
-Charakteristické podřetězce: jednotlivé úseky křivky EKG budou označeny písmeny, tato písmena tvoří v chronologickém pořadí charakteristické podřetězce signálu.
-EKG: elektrokardiogram - záznam časové změny elektrického potenciálu způsobeného srdeční aktivitou. 
+* Charakteristické podřetězce: jednotlivé úseky křivky EKG budou označeny písmeny, tato písmena tvoří v chronologickém pořadí charakteristické podřetězce signálu.
+* EKG: elektrokardiogram - záznam časové změny elektrického potenciálu způsobeného srdeční aktivitou. 
 ## Dodatek B: Analytické modely
 Zatím není relevantní.
 ## Dodatek C: Návrh GUI
