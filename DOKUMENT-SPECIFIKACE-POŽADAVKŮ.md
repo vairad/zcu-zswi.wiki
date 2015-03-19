@@ -201,8 +201,10 @@ Zabezpečení dat a přístupu aplikace bude realizováno na úrovni přístupu 
 ## Dodatek A: Slovníček
 * Charakteristické podřetězce: jednotlivé úseky křivky EKG budou označeny písmeny, tato písmena tvoří v chronologickém pořadí charakteristické podřetězce signálu.
 * EKG: elektrokardiogram - záznam časové změny elektrického potenciálu způsobeného srdeční aktivitou. 
+
 ## Dodatek B: Analytické modely
 Zatím není relevantní.
+
 ## Dodatek C: Návrh GUI
 ### Modul PROMOTION
 ![obrázek GUI](https://camo.githubusercontent.com/1c81e2c5d80d3e7bd253aaa01dd5e587a0649a1f/687474703a2f2f65666c7961782e636f6d2f6170702f7a7377692f6775692f654865616c74682e706e67)
