@@ -72,7 +72,7 @@ Uživatelská dokumentace bude obsahovat:
 * popis API k použití aplikace pro Arduino
 
 ## 2.7	Předpoklady a závislosti
-Nezávislost na platformě je předpokládána z použití frameworku Qt, je ale možné, že díky využití specifických funkcí a konstrukcí se systém vyhraní pouze k provozu na OS Windows.
+Nezávislost na operačním systému je předpokládána z použití frameworku Qt, je ale možné, že díky využití specifických funkcí a konstrukcí se systém vyhraní pouze k provozu na OS Windows.
 
 # 3.	Funkce systému
 
@@ -103,7 +103,7 @@ Uživatel bude moci nastavit, které senzory bude aplikace přijímat, a začát
 
 ## 3.2	Vizualizace přijatých dat
 ### 3.2.1	Popis a priorita
-Tato část systému má na starost o vizualizaci přijatých dat.
+Tato část systému má na starost vizualizaci přijatých dat.
 Priorita VYSOKÁ
 ### 3.2.2	Události a odpovědi
 Přijatá data aplikace vizualizuje.
@@ -128,9 +128,8 @@ Priorita STŘEDNÍ
 Vizualizace přijatých dat z Arduina.
 ### 3.3.3	 Funkční požadavky
 * POŽADAVEK-1: základní zobrazení získaných dat
-* POŽADAVEK-2: snadné a intuitivní uživatelské ovládání právě snímaných dat
-* POŽADAVEK-3: snadné a intuitivní uživatelské ovládání začátku a konce snímání
-* POŽADAVEK-4: robustnost aplikace
+* POŽADAVEK-2: snadné ovládání právě snímaných dat uživatelem
+* POŽADAVEK-3: snadné ovládání začátku a konce snímání uživatelem
 
 ## 3.4	Modul SCIENCE
 ### 3.4.1	Popis a priorita
@@ -140,8 +139,8 @@ Priorita STŘEDNÍ
 
 ### 3.4.3	 Funkční požadavky
 * POŽADAVEK-1: základní zobrazení získaných dat
-* POŽADAVEK-2: snadné a intuitivní uživatelské ovládání právě snímaných dat
-* POŽADAVEK-3: snadné a intuitivní uživatelské ovládání začátku a konce snímání
+* POŽADAVEK-2: snadné uživatelské ovládání právě snímaných dat
+* POŽADAVEK-3: snadné uživatelské ovládání začátku a konce snímání
 * POŽADAVEK-4: detail konkrétního senzoru
 * POŽADAVEK-5: přehledné uložení naměřených dat do formátu .csv pro další zpracování
 
@@ -200,7 +199,7 @@ Zabezpečení dat a přístupu aplikace bude realizováno na úrovni přístupu 
 
 # 6.	Ostatní požadavky
 ## Dodatek A: Slovníček
-Charakteristické podřetězce:
+Charakteristické podřetězce: jednotlivé úseky křivky EKG budou označeny písmeny, tato písmena tvoří v chronologickém pořadí charakteristické podřetězce signálu.
 EKG: elektrokardiogram - záznam časové změny elektrického potenciálu způsobeného srdeční aktivitou. 
 ## Dodatek B: Analytické modely
 Zatím není relevantní.
