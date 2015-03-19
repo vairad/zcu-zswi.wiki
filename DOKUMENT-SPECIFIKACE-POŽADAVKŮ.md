@@ -42,15 +42,15 @@ Jedná se o nový systém. Již existuje jednoduchá aplikace pro Android, ta v�
 * klasifikace EKG signálu
 
 ## 2.3	Třídy uživatelů
-* PACIENT - osoba, na které jsou umístěny měřicí přístroje. Může hrát zároveň roli LAIKA, nebo ODBORNÍKA.
 * LAIK - osoba, jež nemusí zcela rozumět problematice, ale z aplikace pochopí výsledky dat. S jednoduchou nápovědou dokáže pacientovi nasadit senzory.
 * ODBORNÍK - osoba, která rozumí problematice a využije podrobného zobrazení zaznamenaných dat, případně data pomocí aplikace pouze zaznamená. Dokáže nasadit pacientovi senzory.
+* PACIENT - osoba, na které jsou umístěny měřicí přístroje. Může hrát zároveň roli LAIKA, nebo ODBORNÍKA.
 
 ## 2.4	Provozní prostředí
 Provozní prostředí se liší pro platformu s GUI aplikací a Arduino.
 Na Arduino jsou následující požadavky:
 * Arduino UNO
-* E-health senzor v 2.0
+* e-Health senzor v 2.0
 * Bluetooth
 
 Na desktop jsou následující požadavky:
@@ -125,7 +125,7 @@ Aplikace uživateli umožní uložení přijatých dat do formátu .csv.
 Jedná se o šablonu uživatelského rozhraní vhodnou pro prezentaci systému široké veřejnosti.
 Priorita STŘEDNÍ
 ### 3.3.2	Události a odpovědi
-Vizualizace přijatých dat z Arduina.
+
 ### 3.3.3	 Funkční požadavky
 * POŽADAVEK-1: základní zobrazení získaných dat
 * POŽADAVEK-2: snadné ovládání právě snímaných dat uživatelem
@@ -168,7 +168,7 @@ Více oken
 * Možnost nastavení snímání po určitý čas (např. 2 minuty)
 
 ## 4.2	Hardwarová rozhraní
-* E-health version 2.0 - senzory: EKG, GSR, teplota, akcelerometr, okysličení a puls
+* e-Health version 2.0 - senzory: EKG, GSR, teplota, akcelerometr, okysličení a puls
 * Arduino UNO
 
 ## 4.3	Softwarová rozhraní
