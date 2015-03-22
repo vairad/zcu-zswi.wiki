@@ -3,10 +3,10 @@
 #Obsah
 
 * [[1 Úvod|Objektově-orientovaný-návrh#1-Úvod]]
-* [[2 Kontext a architektura systému|Objektově-orientovaný-návrh#2-Kontext-a-architektura-systému]]
-* [[3 Typy informací zpracovávané systémem|Objektově-orientovaný-návrh#3-Typy-informací-zpracovávané-systémem]]
+* [[2 Kontext a architektura systému|Objektově-orientovaný-návrh#2-kontext-a-architektura-systému]]
+* [[3 Typy informací zpracovávané systémem|Objektově-orientovaný-návrh#3-typy-informací-zpracovávané-systémem]]
 * [[4 Podsystémy|Objektově-orientovaný-návrh#4-podsystémy]]
-* [[5 Přiřazení tříd/modulů programátorům|Objektově-orientovaný-návrh#5]]
+* [[5 Přiřazení tříd/modulů programátorům|Osdjgpvwipendvpasnvqponaspovnpoewn]]
 
 #1. Úvod 
 
