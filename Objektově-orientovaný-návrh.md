@@ -32,12 +32,10 @@ Dokument specifikace požadavků - [[Github WIKI|DOKUMENT-SPECIFIKACE-POŽADAVK�
 
 #2. Kontext a architektura systému
 ##2.1 Kontext systému
-
-USE CASE DIAGRAM###################################################################################x
+![Diagram případů užití](https://github.com/vairad/zcu-zswi/blob/master/dokumentace/use_case.png)
 
 ##2.2 Architektura systému, přehled podsystémů
-
-KOMPONENTOVÝ DIAGRAM####################################################################################
+![Diagram komponent systému](https://github.com/vairad/zcu-zswi/blob/master/dokumentace/soucinnost_komponent.png)
 
 Systém je rozdělen do dvou podsystémů.
 * První podsystém je aplikace pro platformu Arduino
