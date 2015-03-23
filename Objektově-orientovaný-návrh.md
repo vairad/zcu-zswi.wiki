@@ -59,15 +59,15 @@ Systém je rozdělen do dvou podsystémů.
 
 #4. Podsystémy
 
-Systém se skládá ze dvou podsystémů.
+Systém se skládá ze dvou podsystémů: Jauvajs Desktop, systém zpracovávající naměřené hodnoty, a Jauvajs Ino, systém zajišťující čtení hodnot na senzorech a jejich následné odesílání.
 
-##4.1 Arduino
+##4.1 Jauvajs Ino
 
 Tento podsystém má za úkol odečíst data ze senzorů a odeslat je pomocí Bluetooth do počítače s aplikací.
 
 ###4.1.1 Přehled modulů
 
-Aplikace na Arduino je strukturově rozdělená na dva uzavřené moduly: **setup()** (příprava) a **loop()** (smyčka). Po spuštění se jednou provede výkonná část modulu příprava a poté se do nekonečna (respektive do ukončení napájení) provádí výkonná část modulu smyčka
+Aplikace na Arduino je strukturově rozdělená na dva uzavřené moduly: **setup()** (příprava) a **loop()** (smyčka). Po spuštění se jednou provede výkonná část modulu příprava a poté se do nekonečna (respektive do ukončení napájení) provádí výkonná část modulu smyčka.
 
 ###4.1.2 Modul příprava
 
@@ -75,7 +75,7 @@ Prvotně nastaví jednotku modulační rychlosti na 9600 Baudů a inicializuje s
 
 ###4.1.3 Modul smyčka
 
-Tento modul 
+Pravidelně snímá hodnoty soustavně měřené senzory pomocí funkcí poskytnutých knihovnou eHealth Sensor Platform. Tyto hodnoty pak ve formátu uvedeném v [Referenční Příručce](https://github.com/vairad/zcu-zswi/wiki/Referen%C4%8Dn%C3%AD-p%C5%99%C3%ADru%C4%8Dka) odesílá na sériový port. Mimo čtení a odesílání hodnot se také ve smyčce pravidelně čte vstup ze sériového portu a pokud je zjištěn validní příkaz, provede se příslušná aktivace nebo deaktivace senzorů. Tyto příkazy jsou také popsány v [Referenční Příručce](https://github.com/vairad/zcu-zswi/wiki/Referen%C4%8Dn%C3%AD-p%C5%99%C3%ADru%C4%8Dka).
 
 ####4.1.3.1 Funkce
 Zde popište veřejné metody třídy ve formě deklarace a popisu činnosti. Prosím nepopisujte metody, které nejsou nebo nemají být navenek viditelné.
@@ -86,7 +86,7 @@ Pokud je pro uživatele metody zajímavý algoritmus, můžete ho také uvést (
 
 Pokud je to zapotřebí, je možné metody rozdělit do skupin podle účelu do samostatných podsekcí. Pokud má třída veřejné atributy, je možné je popsat v samostatné sekci.
 
-##4.2 Desktop
+##4.2 Jauvajs Desktop
 
 Tento podsystém má za úkol:
 * přijmout, zpracovat, zobrazit a případně uložit data ze senzorů 
