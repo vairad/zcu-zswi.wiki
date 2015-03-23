@@ -44,7 +44,7 @@ Systém je rozdělen do dvou podsystémů.
 ##2.3 Zvolená technologie
 
 * Arduino:
- * C - uživatelsky jednoduchý jazyk pro programování platformy Arduino
+ * C++ - uživatelsky jednoduchý jazyk pro programování platformy Arduino
  * knihovna ArduPi (Cooking Hacks) - [[online | http://www.cooking-hacks.com/documentation/tutorials/raspberry-pi-to-arduino-shields-connection-bridge?utm_source=banner_raspberry&utm_medium=banner#step4]]
 
 * Desktop:
@@ -67,13 +67,17 @@ Tento podsystém má za úkol odečíst data ze senzorů a odeslat je pomocí Bl
 
 ###4.1.1 Přehled modulů
 
-Aplikace na Arduino obsahuje pouze jediný modul, který se stará o obsluhu smyčky.
+Aplikace na Arduino je strukturově rozdělená na dva uzavřené moduly: **setup()** (příprava) a **loop()** (smyčka). Po spuštění se jednou provede výkonná část modulu příprava a poté se do nekonečna (respektive do ukončení napájení) provádí výkonná část modulu smyčka
 
-###4.1.2 Modul smyčka
+###4.1.2 Modul příprava
 
-Zde popište účel třídy nebo modulu.
+Prvotně nastaví jednotku modulační rychlosti na 9600 Baudů a inicializuje senzor pro měření pulzu a okysličení a senzor zkoumající polohu (akcelerometr). Dále už jen nastaví signál přerušení měřiči pulsu a okysličení.
 
-####4.1.2.1 Funkce
+###4.1.3 Modul smyčka
+
+Tento modul 
+
+####4.1.3.1 Funkce
 Zde popište veřejné metody třídy ve formě deklarace a popisu činnosti. Prosím nepopisujte metody, které nejsou nebo nemají být navenek viditelné.
 
 Pokud již znáte typ parametrů, v deklaraci ho uveďte; pokud typ parametrů ještě neznáte, použijte pseudokód. Popis činnosti metody, způsob využití parametrů a význam návratové hodnoty uveďte slovně.
