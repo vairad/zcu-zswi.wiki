@@ -14,7 +14,7 @@ Arduino po spuštění čte hodnoty ze senzorů a následně je odesílá ve for
 Kde každá značka označuje senzorovou hodnotu podle následující tabulky. Kulaté závorky se ve skutečnosti neodesílají ale zde označují, že se (uzavřený celek) odesílá nebo neodesílá podle nastavení.
 
 Značka | Senzor                     | Bitové odsazení | Datový typ
----    | ---                        | ---             |
+---    | ---                        | ---             | ---
 T&     | Teplota                    | 0 / 1000000     | float
 P&     | Puls                       | 4 / 0000100     | int
 O&     | Okysličení                 | 5 / 0000010     | int
