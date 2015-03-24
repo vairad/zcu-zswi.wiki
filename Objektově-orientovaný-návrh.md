@@ -42,7 +42,7 @@ Systém je rozdělen do dvou podsystémů.
 ##2.3 Zvolená technologie
 
 * Arduino:
- * C - uživatelsky jednoduchý jazyk pro programování platformy Arduino
+ * C/C++ - uživatelsky jednoduchý jazyk pro programování platformy Arduino
  * knihovna ArduPi (Cooking Hacks) - [[online | http://www.cooking-hacks.com/documentation/tutorials/raspberry-pi-to-arduino-shields-connection-bridge?utm_source=banner_raspberry&utm_medium=banner#step4]]
 
 * Desktop:
@@ -86,6 +86,9 @@ Pravidelně snímá hodnoty soustavně měřené senzory pomocí funkcí poskytn
 Tento podsystém má za úkol:
 * přijmout, zpracovat, zobrazit a případně uložit data ze senzorů 
 * zpracovávat uživateli zadaná metadata.
+
+Základní funkcionalita a mechanismus systému:
+![Sekvenční diagram](https://github.com/vairad/zcu-zswi/blob/master/dokumentace/sekvencni_diagram.png)
 
 ###4.1.1 Přehled tříd
 
