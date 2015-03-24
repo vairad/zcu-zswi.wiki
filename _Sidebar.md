@@ -8,3 +8,6 @@
 * Návody a příručky
  * [[Referenční příručka Arduino|Referenční-příručka]]
  * [[Návody|Návody]]
+* Tým
+ * [Hodinovník](https://docs.google.com/spreadsheets/d/1VRU1-_2u72aNLpvvuy9QX2OPEDO9z0-umNYoPJxIfns/edit?usp=sharing)
+ * [[Kontakty|Kontaktní-informace]]
