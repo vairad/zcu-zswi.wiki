@@ -8,6 +8,7 @@
 * Analýza struktury programu
 * Objektový návrh
 * Definice rozhraní mezi částmi systému
+
 ## GUI 
 * Základní GUI, spustitelná kostra aplikace
 
