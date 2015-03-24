@@ -10,11 +10,7 @@
 
 #1. Úvod 
 
-Zde krátce popište účel tohoto dokumentu a jeho strukturu.
-
-Tento dokument má popisovat návrh softwarového systému. Nejprve bude popsán kontext systému a celková architektura systému. Poté následuje návrh jednotlivých podsystémů. Poslední oddíl dokumentu obsahuje přidělení jednotlivých částí (tříd nebo modulů) programátorům.
-
-Návrh systému slouží jako kostra pro implementaci a jako dokumentace pro jeho pozdější údržbu.
+Tento dokument slouží jako návod pro tvorbu a využití částí systému. V dalších kapitolách bude podrobně popsán kontext, smysl a součinnost jednotlivých podsystémů a jejich komponent.
 
 ##1.1 Účel systému 
 
@@ -28,7 +24,9 @@ Tento systém bude využívat platformu Arduino s e-Health senzorem k získání
 
 ##1.3 Odkazy na další dokumenty 
 
-Dokument specifikace požadavků - [[Github WIKI|DOKUMENT-SPECIFIKACE-POŽADAVKŮ]]
+* Dokument specifikace požadavků - [[Github WIKI|DOKUMENT-SPECIFIKACE-POŽADAVKŮ]]
+* knihovna ArduPi (Cooking Hacks) - [[online | http://www.cooking-hacks.com/documentation/tutorials/raspberry-pi-to-arduino-shields-connection-bridge?utm_source=banner_raspberry&utm_medium=banner#step4]]
+* Referenční příručka Arduino ([[Github WIKI|Referenční-příručka]]
 
 #2. Kontext a architektura systému
 ##2.1 Kontext systému
@@ -44,18 +42,24 @@ Systém je rozdělen do dvou podsystémů.
 ##2.3 Zvolená technologie
 
 * Arduino:
- * C++ - uživatelsky jednoduchý jazyk pro programování platformy Arduino
+ * C - uživatelsky jednoduchý jazyk pro programování platformy Arduino
  * knihovna ArduPi (Cooking Hacks) - [[online | http://www.cooking-hacks.com/documentation/tutorials/raspberry-pi-to-arduino-shields-connection-bridge?utm_source=banner_raspberry&utm_medium=banner#step4]]
 
 * Desktop:
- * framework QT - podpora mnoha systémy (snadná přenositelnost)
- * C/C++ - vychází z použití Qt
+ * framework QT - podpora mnoha operačními systémy (snadná přenositelnost)
+ * C/C++ - vychází z volby použití frameworku Qt
 
 #3. Typy informací zpracovávané systémem
 
 ##3.1 Formát komunikace Arduino - Desktop
 
+Pro komunikaci mezi Arduinem a Desktopem je použita sériová linka, zprostředkovaná technologií Bluetooth.
+
+Arduino bude posílat a reagovat na ASCII znaky s jasně interpretovanou hodnotou viz Referenční příručka Arduino ([[Github WIKI|Referenční-příručka]])
+
 ##3.2 Formát výstupních souborů
+
+Jako výstup záznamu signálu bude vytvoření složky dle jména měřeného pacienta, ve které budou umístěny soubory z jednotlivých měření s názvy dle data a času provádění měření. Každý soubor bude obsahovat časový záznam měření tedy, co jeden řádek souboru to jedna naměřená hodnota. První řádek souboru bude vždy záhlaví tabulky s informacemi o datech (zvolených senzorech). Půjde o soubory formátu .csv a každý senzor (sloupec) bude oddělen znakem '**_;_**'. Ve složce pacienta bude taktéž umístěn soubor s metadaty pacienta.
 
 #4. Podsystémy
 
@@ -63,7 +67,7 @@ Systém se skládá ze dvou podsystémů: Jauvajs Desktop, systém zpracovávaj�
 
 ##4.1 Jauvajs Ino
 
-Tento podsystém má za úkol odečíst data ze senzorů a odeslat je pomocí Bluetooth do počítače s aplikací.
+Tento podsystém běží na platformě Arduino. Má za úkol odečíst data ze senzorů a odeslat je pomocí Bluetooth do počítače s aplikací.
 
 ###4.1.1 Přehled modulů
 
@@ -75,16 +79,7 @@ Prvotně nastaví jednotku modulační rychlosti na 9600 Baudů a inicializuje s
 
 ###4.1.3 Modul smyčka
 
-Pravidelně snímá hodnoty soustavně měřené senzory pomocí funkcí poskytnutých knihovnou eHealth Sensor Platform. Tyto hodnoty pak ve formátu uvedeném v [Referenční Příručce](https://github.com/vairad/zcu-zswi/wiki/Referen%C4%8Dn%C3%AD-p%C5%99%C3%ADru%C4%8Dka) odesílá na sériový port. Mimo čtení a odesílání hodnot se také ve smyčce pravidelně čte vstup ze sériového portu a pokud je zjištěn validní příkaz, provede se příslušná aktivace nebo deaktivace senzorů. Tyto příkazy jsou také popsány v [Referenční Příručce](https://github.com/vairad/zcu-zswi/wiki/Referen%C4%8Dn%C3%AD-p%C5%99%C3%ADru%C4%8Dka).
-
-####4.1.3.1 Funkce
-Zde popište veřejné metody třídy ve formě deklarace a popisu činnosti. Prosím nepopisujte metody, které nejsou nebo nemají být navenek viditelné.
-
-Pokud již znáte typ parametrů, v deklaraci ho uveďte; pokud typ parametrů ještě neznáte, použijte pseudokód. Popis činnosti metody, způsob využití parametrů a význam návratové hodnoty uveďte slovně.
-
-Pokud je pro uživatele metody zajímavý algoritmus, můžete ho také uvést (popřípadě ve formě stavového diagramu apod.)
-
-Pokud je to zapotřebí, je možné metody rozdělit do skupin podle účelu do samostatných podsekcí. Pokud má třída veřejné atributy, je možné je popsat v samostatné sekci.
+Pravidelně snímá hodnoty soustavně měřené senzory pomocí funkcí poskytnutých knihovnou eHealth Sensor Platform. Tyto hodnoty pak ve formátu uvedeném v [[Referenční Příručce|Referenční-příručka]] odesílá na sériový port. Mimo čtení a odesílání hodnot se také ve smyčce pravidelně čte vstup ze sériového portu a pokud je zjištěn validní příkaz, provede se příslušná aktivace nebo deaktivace senzorů. Tyto příkazy jsou také popsány v [[Referenční Příručce|Referenční-příručka]].
 
 ##4.2 Jauvajs Desktop
 
