@@ -5,6 +5,7 @@
  * [[Plán II. Iterace|plán-II.iterace]]
  * [[Plán III. Iterace|plán-III.iterace]]
  * [[Plán IV. Iterace|plán-IV.iterace]]
+ * [[Plán V. Iterace|plán-V.iterace]]
 * Návody a příručky
  * [[Referenční příručka Arduino|Referenční-příručka]]
  * [[Návody|Návody]]
