@@ -8,7 +8,7 @@
 * [[4 Podsystémy|Objektově-orientovaný-návrh#4-podsystémy]]
 * [[5 Přiřazení programátorů|Objektově-orientovaný-návrh#5-Přiřazení-programátorů]]
 
-#1. Úvod 
+#1 Úvod 
 
 Tento dokument slouží jako návod pro tvorbu a využití částí systému. V dalších kapitolách bude podrobně popsán kontext, smysl a součinnost jednotlivých podsystémů a jejich komponent.
 
@@ -18,7 +18,7 @@ Tento systém bude využívat platformu Arduino s e-Health senzorem k získání
 
 ##1.2 Slovníček definic, pojmů a zkratek
 
-* Arduino: v tomto projek tu je uvažována kombinace Arduino UNO s E-health senzor platformou. 
+* Arduino: v tomto projektu je uvažována kombinace Arduino UNO s E-health senzor platformou. 
 * Charakteristické podřetězce: jednotlivé úseky křivky EKG budou označeny písmeny, tato písmena tvoří v chronologickém pořadí charakteristické podřetězce signálu.
 * EKG: elektrokardiogram - záznam časové změny elektrického potenciálu způsobeného srdeční aktivitou.
 
@@ -28,7 +28,7 @@ Tento systém bude využívat platformu Arduino s e-Health senzorem k získání
 * knihovna ArduPi (Cooking Hacks) - [[online | http://www.cooking-hacks.com/documentation/tutorials/raspberry-pi-to-arduino-shields-connection-bridge?utm_source=banner_raspberry&utm_medium=banner#step4]]
 * Referenční příručka Arduino ([[Github WIKI|Referenční-příručka]]
 
-#2. Kontext a architektura systému
+#2 Kontext a architektura systému
 ##2.1 Kontext systému
 ![Diagram případů užití](https://github.com/vairad/zcu-zswi/blob/master/dokumentace/use_case.png)
 
@@ -49,7 +49,7 @@ Systém je rozdělen do dvou podsystémů.
  * framework QT - podpora mnoha operačními systémy (snadná přenositelnost)
  * C/C++ - vychází z volby použití frameworku Qt
 
-#3. Typy informací zpracovávané systémem
+#3 Typy informací zpracovávané systémem
 
 ##3.1 Formát komunikace Arduino - Desktop
 
@@ -61,7 +61,7 @@ Arduino bude posílat a reagovat na ASCII znaky s jasně interpretovanou hodnoto
 
 Jako výstup záznamu signálu bude vytvoření složky dle jména měřeného pacienta, ve které budou umístěny soubory z jednotlivých měření s názvy dle data a času provádění měření. Každý soubor bude obsahovat časový záznam měření tedy, co jeden řádek souboru to jedna naměřená hodnota. První řádek souboru bude vždy záhlaví tabulky s informacemi o datech (zvolených senzorech). Půjde o soubory formátu .csv a každý senzor (sloupec) bude oddělen znakem '**_;_**'. Ve složce pacienta bude taktéž umístěn soubor s metadaty pacienta.
 
-#4. Podsystémy
+#4 Podsystémy
 
 Systém se skládá ze dvou podsystémů: Jauvajs Desktop, systém zpracovávající naměřené hodnoty, a Jauvajs Ino, systém zajišťující čtení hodnot na senzorech a jejich následné odesílání.
 
@@ -71,7 +71,7 @@ Tento podsystém běží na platformě Arduino. Má za úkol odečíst data ze s
 
 ###4.1.1 Přehled modulů
 
-Aplikace na Arduino je strukturově rozdělená na dva uzavřené moduly: **setup()** (příprava) a **loop()** (smyčka). Po spuštění se jednou provede výkonná část modulu příprava a poté se do nekonečna (respektive do ukončení napájení) provádí výkonná část modulu smyčka.
+Aplikace na Arduino je strukturovaně rozdělená na dva uzavřené moduly: **setup()** (příprava) a **loop()** (smyčka). Po spuštění se jednou provede výkonná část modulu příprava a poté se do nekonečna (respektive do ukončení napájení) provádí výkonná část modulu smyčka.
 
 ###4.1.2 Modul příprava
 
@@ -113,7 +113,7 @@ Rozhraní zaručuje podporu pro analýzu přijatých dat ze senzoru
 
 ##### Metody
 * int **getVysledekAnalyzy()**;
- * Tato metoda vrací číselnou hodnotu ze stupnice semaforu zdánilvé "zdravosti" pacienta.
+ * Tato metoda vrací číselnou hodnotu ze stupnice semaforu zdánlivé "zdravosti" pacienta.
 * void **analyzuj(_DataSenzoru_)**;
  * Tato metoda je zodpovědná za zpracování dat.
 * char* **getZprava()**;
@@ -150,7 +150,7 @@ Tato třída je zodpovědná za získání dat pomocí IMiner a předání konkr
  * V konstruktoru této třídy je třeba předat instanci IMiner, pomocí které bude možné získat data do aplikace.
 
 ##### Metody
-* **void předejData()**
+* **void predejData()**
  * Metoda která získá záznam z IMiner, rozdělí ho na konkrétní hodnoty a ty následně předá zaregistrovaným senzorům.
 * **boolean zaregistrujSenzor(IPracujici senzor, char typSenzoru)**
  * Metoda, která registruje senzor ke specifickému typu dat. Návratová hodnota signalizuje úspěch.
@@ -194,7 +194,7 @@ Tato třída se stará o statickou analýzu charakteristického řetězce signá
 * int **urciOdchylkuOdPriznaku()**
  * Metoda, která určí průměrnou odchylku nalezených podřetězců.
 
-#5. Přiřazení programátorů
+#5 Přiřazení programátorů
 * Modul Arduino - Štěpán Ševčík
 * Klasifikační třídy a třída EKG - Denisa Tarantíková
 * Třídy z user interface a implementace rozhraní IZobrazitelny - David Jaroš, Radek Vais
