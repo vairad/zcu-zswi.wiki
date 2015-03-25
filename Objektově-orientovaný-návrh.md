@@ -180,7 +180,7 @@ Tato třída obsahuje algoritmus přepisu EKG signálu na řetězec. A všechny 
 * char* **getRetezec()**
  * Metoda, která vrátí odkaz na vygenerovaný řetězec.
 
-####4.2.1.7 Třída AnalyzatorEKG
+####4.2.1.8 Třída AnalyzatorEKG
 
 Tato třída se stará o statickou analýzu charakteristického řetězce signálu EKG. 
 
@@ -191,6 +191,19 @@ Tato třída se stará o statickou analýzu charakteristického řetězce signá
  * Metoda, která spočte výskyt podřetězců s maximální vzdáleností n. (Vzdálenost n závisí na dalším zkoumání a testování) 
 * int **urciOdchylkuOdPriznaku()**
  * Metoda, která určí průměrnou odchylku nalezených podřetězců.
+
+####4.2.1.9 Interface IUlozitelny
+Obstarává meziplatformní ukládání dat 
+
+##### Metody
+* boolean **ulozMetaData()**;
+ * Uloží seznam metadat do datového úložiště
+
+* QScene **ulozZaznam()**;
+ * Uloží nahraný záznam do souboru
+
+* QScene **pridejRadek()**;
+ * Ukládá do paměti jednotlivá data ze senzorů, která se později uloží do souboru
 
 #5 Přiřazení programátorů
 * Modul Arduino - Štěpán Ševčík
