@@ -43,7 +43,7 @@ Systém je rozdělen do dvou podsystémů.
 
 * Arduino:
  * C/C++ - uživatelsky jednoduchý jazyk pro programování platformy Arduino
- * knihovna ArduPi (Cooking Hacks) - [[online | http://www.cooking-hacks.com/documentation/tutorials/raspberry-pi-to-arduino-shields-connection-bridge?utm_source=banner_raspberry&utm_medium=banner#step4]]
+ * knihovna ArduPi Cooking Hacks) - [[online | http://www.cooking-hacks.com/documentation/tutorials/raspberry-pi-to-arduino-shields-connection-bridge?utm_source=banner_raspberry&utm_medium=banner#step4]]
 
 * Desktop:
  * framework QT - podpora mnoha operačními systémy (snadná přenositelnost)
@@ -145,7 +145,7 @@ Tato třída je zodpovědná za získání dat pomocí IMiner a předání konkr
 ##### Konstruktor
 
 * **DataManager(IMiner)**
- * V konstruktoru této třídy je třeba předat instanci IMiner, pomocí které bude možné získat data do aplikace.
+ * V konstruktoru této třídy je třeba předat instanci IUlozitelny a IMiner, pomocí které bude možné získat data do aplikace. 
 
 ##### Metody
 * **void predejData()**
