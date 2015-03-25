@@ -171,20 +171,27 @@ Tato třída implementuje rozhraní IAnalyzovatelný. K analýze využívá tř�
 
 ####4.2.1.7 Třída PrepisovacEKG
 
-Tato třída obsahuje algoritmus přepisu EKG signálu na řetězec. A všechny konstanty spojené s nastavením samotného přepisu.
-
-##### Konstruktor
-
-* **DataManager(IMiner)**
- * V konstruktoru této třídy je třeba předat instanci IMiner, pomocí které bude možné získat data do aplikace.
+Tato třída obsahuje algoritmus přepisu EKG signálu na řetězec. A všechny konstanty spojené s nastavením samotného přepisu. Výsledky se získají pomocí statických metod.
 
 ##### Metody
-* **void předejData()**
- * Metoda která získá záznam z IMiner, rozdělí ho na konkrétní hodnoty a ty následně předá zaregistrovaným senzorům.
-* **boolean zaregistrujSenzor(IPracujici senzor, char typSenzoru)**
- * Metoda, která registruje senzor ke specifickému typu dat. Návratová hodnota signalizuje úspěch.
-* **boolean odeberSenzor(IPracujici)**
- * Metoda, která vyřadí senzor z odběru dat. Návratová hodnota signalizuje úspěch.
 
+* boolean **nastavData(float[])**
+ * Metoda, která zajistí předání odkazu na pole dat ke zpracování.
+* int **prepišData()**
+ * Metoda, která provede přepsání, respektive vytvoření charakteristického řetězce signálu. Vrací chybovou hodnotu procesu nebo 0 pokud vše proběhlo bez komplikací.
+* char* **getRetezec()**
+ * Metoda, která vrátí odkaz na vygenerovaný řetězec.
+
+####4.2.1.7 Třída AnalyzatorEKG
+
+Tato třída se stará o statickou analýzu charakteristického řetězce signálu EKG. 
+
+##### Metody
+* boolean **nastavPriznak(char[] podretezec)**
+ * Metoda která nastaví právě zpracovávaný příznak.
+* int **sledujCetnost()**
+ * Metoda, která spočte výskyt podřetězců s maximální vzdáleností n. (Vzdálenost n závisí na dalším zkoumání a testování) 
+* int **urciOdchylkuOdPriznaku()**
+ * Metoda, která určí průměrnou odchylku nalezených podřetězců.
 
 #5. Přiřazení tříd/modulů programátorům
