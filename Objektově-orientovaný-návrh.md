@@ -195,3 +195,7 @@ Tato třída se stará o statickou analýzu charakteristického řetězce signá
  * Metoda, která určí průměrnou odchylku nalezených podřetězců.
 
 #5. Přiřazení tříd/modulů programátorům
+Modul Arduino - Štěpán Ševčík
+Klasifikační třídy a třída EKG - Denisa Tarantíková
+Třídy z user interface a implementace rozhraní IZobrazitelny - David Jaroš, Radek Vais
+Třída ArduMiner a DataManager a implementace IPracujici - Jakub Záruba
