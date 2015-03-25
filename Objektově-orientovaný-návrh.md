@@ -90,9 +90,7 @@ Základní funkcionalita a mechanismus systému:
 
 ###4.2.1 Přehled tříd
 
-Zde bude uveden přehled tříd (modulů), tvořících podsystém.
-
-Každá třída by měla být popsána níže v samostatně očíslované sekci. Na další úrovni číslování mohou být jednotlivé podsekce (účel třídy, popis rozhraní apod.).
+![Class diagram](https://github.com/vairad/zcu-zswi/blob/master/dokumentace/class.png)
 
 ####4.2.1.2 Interface IMiner
 
@@ -204,6 +202,27 @@ Obstarává meziplatformní ukládání dat
 
 * QScene **pridejRadek()**;
  * Ukládá do paměti jednotlivá data ze senzorů, která se později uloží do souboru
+
+####4.2.1.10 Třída FileMiner
+Implementuje rozhraní IMiner, jejím úkolem je v co nejkratším čase načíst data ze souboru a odeslat je.
+
+####4.2.1.11 Třída TestMiner
+Generuje provoz dle specifikace Arduina, nahrazuje jeho fyzickou přítomnost. 
+
+####4.2.1.12 Třída MainWindow
+Hlavní okno aplikace, které zodpovídá za zobrazování senzorů. Dědí od třídy QWindow a zprostředkovává otevírání dalších oken aplikace.
+
+####4.2.1.12 Třída SenzorDialog
+Zodpovídá za aktivaci a deaktivaci jednotlivých senzorů.
+
+####4.2.1.12 Třída MetaDialog
+Slouží k úpravě metadat, které předává třídě Datamager.
+
+####4.2.1.13 Třída DetailedWindow
+Obstarává detailní vizualizaci naměřených dat ze senzoru (EKG).
+
+####4.2.1.14 Třída SenzorWidget
+Má za úkol zobrazit jeden konkrétní senzor IZobrazitelny ve widgetu.
 
 #5 Přiřazení programátorů
 * Modul Arduino - Štěpán Ševčík
