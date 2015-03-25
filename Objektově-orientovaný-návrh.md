@@ -6,7 +6,7 @@
 * [[2 Kontext a architektura systému|Objektově-orientovaný-návrh#2-kontext-a-architektura-systému]]
 * [[3 Typy informací zpracovávané systémem|Objektově-orientovaný-návrh#3-typy-informací-zpracovávané-systémem]]
 * [[4 Podsystémy|Objektově-orientovaný-návrh#4-podsystémy]]
-* [[5 Přiřazení tříd/modulů programátorům|Osdjgpvwipendvpasnvqponaspovnpoewn]]
+* [[5 Přiřazení programátorů|Objektově-orientovaný-návrh#5-Přiřazení-programátorů]]
 
 #1. Úvod 
 
@@ -194,8 +194,8 @@ Tato třída se stará o statickou analýzu charakteristického řetězce signá
 * int **urciOdchylkuOdPriznaku()**
  * Metoda, která určí průměrnou odchylku nalezených podřetězců.
 
-#5. Přiřazení tříd/modulů programátorům
-Modul Arduino - Štěpán Ševčík
-Klasifikační třídy a třída EKG - Denisa Tarantíková
-Třídy z user interface a implementace rozhraní IZobrazitelny - David Jaroš, Radek Vais
-Třída ArduMiner a DataManager a implementace IPracujici - Jakub Záruba
+#5. Přiřazení programátorů
+* Modul Arduino - Štěpán Ševčík
+* Klasifikační třídy a třída EKG - Denisa Tarantíková
+* Třídy z user interface a implementace rozhraní IZobrazitelny - David Jaroš, Radek Vais
+* Třída ArduMiner a DataManager a implementace IPracujici - Jakub Záruba
