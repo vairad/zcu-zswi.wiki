@@ -90,24 +90,101 @@ Tento podsystém má za úkol:
 Základní funkcionalita a mechanismus systému:
 ![Sekvenční diagram](https://github.com/vairad/zcu-zswi/blob/master/dokumentace/sekvencni_diagram.png)
 
-###4.1.1 Přehled tříd
+###4.2.1 Přehled tříd
 
 Zde bude uveden přehled tříd (modulů), tvořících podsystém.
 
 Každá třída by měla být popsána níže v samostatně očíslované sekci. Na další úrovni číslování mohou být jednotlivé podsekce (účel třídy, popis rozhraní apod.).
 
-###4.1.2 Třída <název třídy>
+####4.2.1.2 Interface IMiner
 
-Zde popište účel třídy nebo modulu.
-####4.1.1.2 Konstruktory
-Zde popište konstruktory.
-####4.1.1.3 Metody
-Zde popište veřejné metody třídy ve formě deklarace a popisu činnosti. Prosím nepopisujte metody, které nejsou nebo nemají být navenek viditelné.
+Jde o rozhraní deklarující požadavky na získávání dat z aplikace. Implementací tohoto deklaruje využití formátu komunikace viz [[Referenční příručka|Referenční-příručka]]
 
-Pokud již znáte typ parametrů, v deklaraci ho uveďte; pokud typ parametrů ještě neznáte, použijte pseudokód. Popis činnosti metody, způsob využití parametrů a význam návratové hodnoty uveďte slovně.
+##### Metody
 
-Pokud je pro uživatele metody zajímavý algoritmus, můžete ho také uvést (popřípadě ve formě stavového diagramu apod.)
+* void **sendMessage(char* s)**;
+ * Tato metoda je odpovědná za korektní odeslání dat směrem do Arduina.
+* char* **getLastIncoming()**;
+ * Tato metoda navrací řetězec poslední zprávy, pokud už byla poslední zpráva předána vrací _null_.
 
-Pokud je to zapotřebí, je možné metody rozdělit do skupin podle účelu do samostatných podsekcí. Pokud má třída veřejné atributy, je možné je popsat v samostatné sekci.
+#### 4.2.1.3 Interface IAnalyzovatelny
+
+Rozhraní zaručuje podporu pro analýzu přijatých dat ze senzoru
+
+##### Metody
+* int **getVysledekAnalyzy()**;
+ * Tato metoda vrací číselnou hodnotu ze stupnice semaforu zdánilvé "zdravosti" pacienta.
+* void **analyzuj(_DataSenzoru_)**;
+ * Tato metoda je zodpovědná za zpracování dat.
+* char* **getZprava()**;
+ * Tato metoda vrací textovou zprávu o výsledku analýzy.
+
+#### 4.2.1.4 Interface IPracujici
+
+Rozhraní, které umožňuje předat poslední příchozí data ze senzoru.
+
+##### Metody
+
+* void **předejData(float ...)**
+ * Tato metoda zaručuje předání poslední příchozí hodnoty konkrétnímu senzoru. 
+
+####4.2.1.4 Interface IZobrazitelny
+
+Toto rozhraní zaručuje možnost vykreslit výsledky, respektive data senzoru.
+
+##### Metody
+* boolean **validujData()**;
+ * Metoda, která rámcově zkontroluje, zda uložená data mohou být daty ze senzoru.
+* QScene **getSceneGraf()**;
+ * Metoda vrací QScene grafu k zobrazení
+* QScene **getSceneAnalyza()**;
+ * Metoda vrací QScene semaforu výsledku. Pokud senzor nebyl analyzován vrací prázdnou scénu.
+
+####4.2.1.4 Třída DataManager
+
+Tato třída je zodpovědná za získání dat pomocí IMiner a předání konkrétních hodnot konkrétním objektum IPracujici.
+
+##### Konstruktor
+
+* **DataManager(IMiner)**
+ * V konstruktoru této třídy je třeba předat instanci IMiner, pomocí které bude možné získat data do aplikace.
+
+##### Metody
+* **void předejData()**
+ * Metoda která získá záznam z IMiner, rozdělí ho na konkrétní hodnoty a ty následně předá zaregistrovaným senzorům.
+* **boolean zaregistrujSenzor(IPracujici senzor, char typSenzoru)**
+ * Metoda, která registruje senzor ke specifickému typu dat. Návratová hodnota signalizuje úspěch.
+* **boolean odeberSenzor(IPracujici)**
+ * Metoda, která vyřadí senzor z odběru dat. Návratová hodnota signalizuje úspěch.
+
+####4.2.1.5 Třída ArduinoMiner
+
+Tato třída implementuje rozhraní IMiner. K získání dat využívá Bluetooth komunikaci s fyzickým zařízením Arduino.
+
+####4.2.1.6 Třídy Senzorů
+
+Tyto třídy implementují rozhraní IPracujici a IZobrazitelný (případně i IAnalyzovatelny). Každá třída si musí interně uchovávat historii zobrazovaných dat.
+
+##### Třída EKGSenzor
+
+Tato třída implementuje rozhraní IAnalyzovatelný. K analýze využívá třídy PrepisovacEKG a AnalyzatorEKG.
+
+####4.2.1.7 Třída PrepisovacEKG
+
+Tato třída obsahuje algoritmus přepisu EKG signálu na řetězec. A všechny konstanty spojené s nastavením samotného přepisu.
+
+##### Konstruktor
+
+* **DataManager(IMiner)**
+ * V konstruktoru této třídy je třeba předat instanci IMiner, pomocí které bude možné získat data do aplikace.
+
+##### Metody
+* **void předejData()**
+ * Metoda která získá záznam z IMiner, rozdělí ho na konkrétní hodnoty a ty následně předá zaregistrovaným senzorům.
+* **boolean zaregistrujSenzor(IPracujici senzor, char typSenzoru)**
+ * Metoda, která registruje senzor ke specifickému typu dat. Návratová hodnota signalizuje úspěch.
+* **boolean odeberSenzor(IPracujici)**
+ * Metoda, která vyřadí senzor z odběru dat. Návratová hodnota signalizuje úspěch.
+
 
 #5. Přiřazení tříd/modulů programátorům
