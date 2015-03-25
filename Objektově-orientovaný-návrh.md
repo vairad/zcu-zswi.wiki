@@ -69,8 +69,6 @@ Systém se skládá ze dvou podsystémů: Jauvajs Desktop, systém zpracovávaj�
 
 Tento podsystém běží na platformě Arduino. Má za úkol odečíst data ze senzorů a odeslat je pomocí Bluetooth do počítače s aplikací.
 
-###4.1.1 Přehled modulů
-
 Aplikace na Arduino je strukturovaně rozdělená na dva uzavřené moduly: **setup()** (příprava) a **loop()** (smyčka). Po spuštění se jednou provede výkonná část modulu příprava a poté se do nekonečna (respektive do ukončení napájení) provádí výkonná část modulu smyčka.
 
 ###4.1.2 Modul příprava
