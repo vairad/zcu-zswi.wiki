@@ -53,7 +53,7 @@ Systém je rozdělen do dvou podsystémů.
 
 ##3.1 Formát komunikace Arduino - Desktop
 
-Pro komunikaci mezi Arduinem a Desktopem je použita sériová linka, zprostředkovaná technologií Bluetooth.
+Pro komunikaci mezi Arduinem a Desktopem je použita sériová linka, zprostředkovaná technologií Bluetooth nakonfigurovaná na rychlost 115200 Baud.
 
 Arduino bude posílat a reagovat na ASCII znaky s jasně interpretovanou hodnotou viz Referenční příručka Arduino ([[Github WIKI|Referenční-příručka]])
 
@@ -73,7 +73,7 @@ Aplikace na Arduino je strukturovaně rozdělená na dva uzavřené moduly: **se
 
 ###4.1.2 Modul příprava
 
-Prvotně nastaví jednotku modulační rychlosti na 9600 Baudů a inicializuje senzor pro měření pulzu a okysličení a senzor zkoumající polohu (akcelerometr). Dále už jen nastaví signál přerušení měřiči pulsu a okysličení.
+Prvotně nastaví jednotku modulační rychlosti na domluvenou rychlost a inicializuje senzor pro měření pulzu a okysličení a senzor zkoumající polohu (akcelerometr). Dále už jen nastaví signál přerušení měřiči pulsu a okysličení. Ostatní senzory měří hodnoty bez dalších inicializací.
 
 ###4.1.3 Modul smyčka
 
