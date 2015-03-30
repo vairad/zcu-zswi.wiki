@@ -26,7 +26,7 @@ Tento systém bude využívat platformu Arduino s e-Health senzorem k získání
 
 * Dokument specifikace požadavků - [[Github WIKI|DOKUMENT-SPECIFIKACE-POŽADAVKŮ]]
 * knihovna ArduPi (Cooking Hacks) - [[online | http://www.cooking-hacks.com/documentation/tutorials/raspberry-pi-to-arduino-shields-connection-bridge?utm_source=banner_raspberry&utm_medium=banner#step4]]
-* Referenční příručka Arduino ([[Github WIKI|Referenční-příručka]]
+* Referenční příručka Arduino [[Github WIKI|Referenční-příručka]]
 
 #2 Kontext a architektura systému
 ##2.1 Kontext systému
@@ -42,7 +42,7 @@ Systém je rozdělen do dvou podsystémů.
 ##2.3 Zvolená technologie
 
 * Arduino:
- * C/C++ - uživatelsky jednoduchý jazyk pro programování platformy Arduino
+ * C/C++ - jazyk pro programování platformy Arduino
  * knihovna ArduPi Cooking Hacks) - [[online | http://www.cooking-hacks.com/documentation/tutorials/raspberry-pi-to-arduino-shields-connection-bridge?utm_source=banner_raspberry&utm_medium=banner#step4]]
 
 * Desktop:
@@ -59,7 +59,7 @@ Arduino bude posílat a reagovat na ASCII znaky s jasně interpretovanou hodnoto
 
 ##3.2 Formát výstupních souborů
 
-Jako výstup záznamu signálu bude vytvoření složky dle jména měřeného pacienta, ve které budou umístěny soubory z jednotlivých měření s názvy dle data a času provádění měření. Každý soubor bude obsahovat časový záznam měření tedy, co jeden řádek souboru to jedna naměřená hodnota. První řádek souboru bude vždy záhlaví tabulky s informacemi o datech (zvolených senzorech). Půjde o soubory formátu .csv a každý senzor (sloupec) bude oddělen znakem '**_;_**'. Ve složce pacienta bude taktéž umístěn soubor s metadaty pacienta.
+Jako výstup záznamu signálu bude vytvoření složky dle jména měřeného pacienta, ve které budou umístěny soubory z jednotlivých měření s názvy dle data a času provádění měření. Každý soubor bude obsahovat časový záznam měření (jeden řádek souboru = naměřené hodnoty během jednoho měření). První řádek souboru bude vždy záhlaví tabulky s informacemi o datech (zvolených senzorech). Půjde o soubory formátu .csv a každý senzor (sloupec) bude oddělen znakem '**_;_**'. Ve složce pacienta bude taktéž umístěn soubor s metadaty pacienta.
 
 #4 Podsystémy
 
@@ -77,7 +77,7 @@ Prvotně nastaví jednotku modulační rychlosti na domluvenou rychlost a inicia
 
 ###4.1.3 Modul smyčka
 
-Pravidelně snímá hodnoty soustavně měřené senzory pomocí funkcí poskytnutých knihovnou eHealth Sensor Platform. Tyto hodnoty pak ve formátu uvedeném v [[Referenční Příručce|Referenční-příručka]] odesílá na sériový port. Mimo čtení a odesílání hodnot se také ve smyčce pravidelně čte vstup ze sériového portu a pokud je zjištěn validní příkaz, provede se příslušná aktivace nebo deaktivace senzorů. Tyto příkazy jsou také popsány v [[Referenční Příručce|Referenční-příručka]].
+Pravidelně snímá hodnoty soustavně měřené senzory pomocí funkcí poskytnutých knihovnou e-Health Sensor Platform. Tyto hodnoty pak ve formátu uvedeném v [[Referenční příručce|Referenční-příručka]] odesílá na sériový port. Mimo čtení a odesílání hodnot se také ve smyčce pravidelně čte vstup ze sériového portu a pokud je zjištěn validní příkaz, provede se příslušná aktivace nebo deaktivace senzorů. Tyto příkazy jsou také popsány v [[Referenční Příručce|Referenční-příručka]].
 
 ##4.2 Jauvajs Desktop
 
@@ -94,7 +94,7 @@ Základní funkcionalita a mechanismus systému:
 
 ####4.2.1.2 Interface IMiner
 
-Jde o rozhraní deklarující požadavky na získávání dat z aplikace. Implementací tohoto deklaruje využití formátu komunikace viz [[Referenční příručka|Referenční-příručka]]
+Jde o rozhraní deklarující požadavky na získávání dat z aplikace. Implementací tohoto deklaruje využití formátu komunikace (viz [[Referenční příručka|Referenční-příručka]])
 
 ##### Metody
 
@@ -134,11 +134,11 @@ Toto rozhraní zaručuje možnost vykreslit výsledky, respektive data senzoru.
 * QScene **getSceneGraf()**;
  * Metoda vrací QScene grafu k zobrazení
 * QScene **getSceneAnalyza()**;
- * Metoda vrací QScene semaforu výsledku. Pokud senzor nebyl analyzován vrací prázdnou scénu.
+ * Metoda vrací QScene semaforu výsledku. Pokud senzor nebyl analyzován, vrací prázdnou scénu.
 
 ####4.2.1.4 Třída DataManager
 
-Tato třída je zodpovědná za získání dat pomocí IMiner a předání konkrétních hodnot konkrétním objektum IPracujici.
+Tato třída je zodpovědná za získání dat pomocí IMiner a předání konkrétních hodnot konkrétním objektům IPracujici.
 
 ##### Konstruktor
 
@@ -159,22 +159,22 @@ Tato třída implementuje rozhraní IMiner. K získání dat využívá Bluetoot
 
 ####4.2.1.6 Třídy Senzorů
 
-Tyto třídy implementují rozhraní IPracujici a IZobrazitelný (případně i IAnalyzovatelny). Každá třída si musí interně uchovávat historii zobrazovaných dat.
+Tyto třídy implementují rozhraní IPracujici a IZobrazitelny (případně i IAnalyzovatelny). Každá třída si musí interně uchovávat historii zobrazovaných dat.
 
 ##### Třída EKGSenzor
 
-Tato třída implementuje rozhraní IAnalyzovatelný. K analýze využívá třídy PrepisovacEKG a AnalyzatorEKG.
+Tato třída implementuje rozhraní IAnalyzovatelny. K analýze využívá třídy PrepisovacEKG a AnalyzatorEKG.
 
 ####4.2.1.7 Třída PrepisovacEKG
 
-Tato třída obsahuje algoritmus přepisu EKG signálu na řetězec. A všechny konstanty spojené s nastavením samotného přepisu. Výsledky se získají pomocí statických metod.
+Tato třída obsahuje algoritmus přepisu EKG signálu na řetězec a všechny konstanty spojené s nastavením samotného přepisu. Výsledky se získají pomocí statických metod.
 
 ##### Metody
 
 * boolean **nastavData(float[])**
  * Metoda, která zajistí předání odkazu na pole dat ke zpracování.
 * int **prepišData()**
- * Metoda, která provede přepsání, respektive vytvoření charakteristického řetězce signálu. Vrací chybovou hodnotu procesu nebo 0 pokud vše proběhlo bez komplikací.
+ * Metoda, která provede přepsání, respektive vytvoření charakteristického řetězce signálu. Vrací chybovou hodnotu procesu nebo 0, pokud vše proběhlo bez komplikací.
 * char* **getRetezec()**
  * Metoda, která vrátí odkaz na vygenerovaný řetězec.
 
