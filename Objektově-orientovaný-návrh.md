@@ -71,9 +71,13 @@ Tento podsystém běží na platformě Arduino. Má za úkol odečíst data ze s
 
 Aplikace na Arduino je strukturovaně rozdělená na dva uzavřené moduly: **setup()** (příprava) a **loop()** (smyčka). Po spuštění se jednou provede výkonná část modulu příprava a poté se do nekonečna (respektive do ukončení napájení) provádí výkonná část modulu smyčka.
 
+Komunikace s aplikací Desktop probíhá po sériovém portu, jež primárně představuje rozhraní technologie bluetooth ale také může být zprostředkováno přes USB kabel. Je doporučeno nezapínat zařízení s oběma rozhraními souběžně, protože implementace komunikace nelze rozlišit.
+
 ###4.1.2 Modul příprava
 
-Prvotně nastaví jednotku modulační rychlosti na domluvenou rychlost a inicializuje senzor pro měření pulzu a okysličení a senzor zkoumající polohu (akcelerometr). Dále už jen nastaví signál přerušení měřiči pulsu a okysličení. Ostatní senzory měří hodnoty bez dalších inicializací.
+Prvotně nastaví komunikační rychlost a provede inicializaci rozhraní bluetooth pomocí série příkazů, dále inicializuje senzor pro měření pulzu a okysličení a senzor zkoumající polohu (akcelerometr). Nakonec už jen nastaví signál přerušení měřiči pulsu a okysličení. Ostatní senzory měří hodnoty bez dalších inicializací.
+
+Po provedení inicializací zahájí smyčku, ve které vysílá informační zprávu aby aplikace prohledávající porty mohla zjistit, na kterém portu Jauvajs Ino vysílá. Tuto zprávu opakuje, dokud neobdrží požadovanou značku. Po obdržení specifikované značky se dostane do modulu smyčka.
 
 ###4.1.3 Modul smyčka
 
