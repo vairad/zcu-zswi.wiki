@@ -15,13 +15,14 @@ Kde každá značka označuje senzorovou hodnotu podle následující tabulky. K
 
 Značka | Senzor                     | Bitové odsazení | Datový typ
 ---    | ---                        | ---             | ---
-T&     | Teplota                    | 0 / 1000000     | float
-P&     | Puls                       | 4 / 0000100     | int
-O&     | Okysličení                 | 5 / 0000010     | int
-V&     | Vodivost pokožky ( GSR )   | 1 / 0100000     | float
-R&     | Odpor pokožky ( GRS )      | 2 / 0010000     | float
-H&     | Elektrokardiograf          | 3 / 0001000     | float
-A&     | Poloha / akcelerometr      | 6 / 0000001     | unsigned int
+T&     | Teplota                    | 0 / 10000000    | float
+P&     | Puls                       | 4 / 00001000    | int
+O&     | Okysličení                 | 5 / 00000100    | int
+V&     | Vodivost pokožky ( GSR )   | 1 / 01000000    | float
+R&     | Odpor pokožky ( GRS )      | 2 / 00100000    | float
+H&     | Elektrokardiograf          | 3 / 00010000    | float
+A&     | Poloha / akcelerometr      | 6 / 00000010    | unsigned int
+F&     | Airflow / proudění vzduchu | 7 / 00000001    | int
 
 Toto odesílání je značně redundantní a má sloužit pro vyzkoušení komunikace a jednoduché rozlišení zpracovaných hodnot. Lze jej vylepšit prvotním odesláním pořadí značek a následným odesíláním holých hodnot a je třeba jej dále rozšířit o možnost výběru senzorů.
 
