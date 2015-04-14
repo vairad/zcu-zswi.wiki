@@ -1,6 +1,7 @@
 * Specifikace projektu
  * [[Dokument specifikace požadavků|DOKUMENT-SPECIFIKACE-POŽADAVKŮ]]
  * [[Programový návrh aplikace|Objektově-orientovaný-návrh]]
+ * [[Plán testování|Plán-testování]]
 * Iterace
  * [[Plán II. Iterace|plán-II.iterace]]
  * [[Plán III. Iterace|plán-III.iterace]]
