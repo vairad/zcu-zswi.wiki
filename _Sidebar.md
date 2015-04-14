@@ -2,6 +2,7 @@
  * [[Dokument specifikace požadavků|DOKUMENT-SPECIFIKACE-POŽADAVKŮ]]
  * [[Programový návrh aplikace|Objektově-orientovaný-návrh]]
  * [[Plán testování|Plán-testování]]
+ * [[Testování GUI|Testování-GUI]]
 * Iterace
  * [[Plán II. Iterace|plán-II.iterace]]
  * [[Plán III. Iterace|plán-III.iterace]]
