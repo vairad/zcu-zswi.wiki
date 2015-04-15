@@ -23,7 +23,8 @@ Za každou částí je uvedena priorita a důkladnost prováděných testů obla
    * analýza paměťové náročnosti programu (3)
 
 # Způsob testování
-Testování této malé aplikace bude prováděno převážně manuálně s využitím patřičného software. Každý provedený test bude zaznamenán do dokumentu Testování xxx (xxx = testovaná komponenta)
+Testování této malé aplikace bude prováděno manuálně s využitím patřičného software (porovnání souborů atp.). Každý provedený test bude zaznamenán do dokumentu Testování xxx (xxx = testovaná část systému), pro možnost jeho snadného zopakování.
+Aby bylo možné testování označit za hotové, musí projít všechny testy nad poslední verzí programu.
 
 # Testovací data
 Jde o data nutné k snadnému testování aplikace. Převážně se jedná o uměle vytvořená data.
