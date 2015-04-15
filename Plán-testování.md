@@ -31,8 +31,8 @@ Jde o data nutné k snadnému testování aplikace. Převážně se jedná o um�
 
 * soubory s korektními daty
 * soubory s poškozenými daty ze snímání (simuluje špatné odeslání zprávy)
-* různá metadata (pro ověření možnosti přepínat snímanou osobu)
-* soubory s mezními hodnotami (pro ověření korektního zobrazování grafů senzorů)
+* metadata několika uživatelů (pro ověření možnosti přepínat snímanou osobu)
+* soubory s daty v mezních hodnotách (pro ověření korektního zobrazování grafů senzorů)
 
 # Harmonogram testování
 * testování jádra systému (18.-20.4.2015) Radek Vais
