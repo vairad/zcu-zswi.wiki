@@ -18,16 +18,24 @@ Za každou částí je uvedena priorita a důkladnost prováděných testů obla
  * core
    * správné přiřazení odposlechu senzorů (senzor je posluchač dat z DataManageru) (1)
    * správná interpretace poškozených dat (zahození) (1)
+   * správný přepis EKG na řetězec (1)
  * celek
    * analýza paměťové náročnosti programu (3)
 
 # Způsob testování
-
-Testování této malé aplikace bude prováděno převážně manuálně s využitím patřičného software.
+Testování této malé aplikace bude prováděno převážně manuálně s využitím patřičného software. Každý provedený test bude zaznamenán do dokumentu Testování xxx (xxx = testovaná komponenta)
 
 # Testovací data
-    * soubory s poškozenými daty ze snímání
-    * soubory s korektními daty
-    * různí metauživatelé
+Jde o data nutné k snadnému testování aplikace. Převážně se jedná o uměle vytvořená data.
+
+* soubory s korektními daty
+* soubory s poškozenými daty ze snímání (simuluje špatné odeslání zprávy)
+* různá metadata (pro ověření možnosti přepínat snímanou osobu)
+* soubory s mezními hodnotami (pro ověření korektního zobrazování grafů senzorů)
 
 # Harmonogram testování
+* testování jádra systému (18.-20.4.2015) Radek Vais
+* testování Arduina (18.-23.4.2015) Štěpán Ševčík
+* testování GUI PROMOTION (20.-25.4.2015) Radek Vais
+* testování GUI SCIENCE (26.-29.4.2015) Radek Vais, David Jaroš
+
