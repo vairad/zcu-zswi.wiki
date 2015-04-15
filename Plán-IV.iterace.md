@@ -5,6 +5,7 @@
 * Předvedení modulu PROMOTION zadavateli
 * Předvedení modulu SCIENCE zadavateli
 * Jednání o předání projektu
+* vydání beta verze
 
 ##Aplikace
 * Dokončení implementace senzorů
