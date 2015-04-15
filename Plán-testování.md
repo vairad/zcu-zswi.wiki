@@ -41,3 +41,4 @@ Jde o data nutné k snadnému testování aplikace. Převážně se jedná o um�
 * testování analýzy EKG (24.-29.4.2015) Denisa Tarantíková
 * testování GUI SCIENCE (26.-29.4.2015) Radek Vais, David Jaroš
 * testování paměťové náročnosti (29.4.-3.5.2015) Radek Vais, David Jaroš
+* akceptační testování - testy pro kontrolu aplikace před odevzdáním (29.-30.4.)
