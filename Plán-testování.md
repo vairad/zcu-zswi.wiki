@@ -38,5 +38,6 @@ Jde o data nutné k snadnému testování aplikace. Převážně se jedná o um�
 * testování jádra systému (18.-20.4.2015) Radek Vais
 * testování Arduina (18.-23.4.2015) Štěpán Ševčík
 * testování GUI PROMOTION (20.-25.4.2015) Radek Vais
+* testování analýzy EKG (24.-29.4.2015) Denisa Tarantíková
 * testování GUI SCIENCE (26.-29.4.2015) Radek Vais, David Jaroš
 
