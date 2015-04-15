@@ -8,7 +8,7 @@
 
 ##Aplikace
 * Dokončení implementace senzorů
-* Analýza přepsaného řetězce
+* Analýza přepsaného řetězce EKG
 * Spojení GUI a jádra
 
 ##GUI
