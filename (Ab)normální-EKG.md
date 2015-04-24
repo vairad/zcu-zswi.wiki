@@ -1,1 +1,1 @@
-EKG úsek     Normální parametry     Abnormální parametry     Příčiny abnormalit
+EKG úsek    |   Normální parametry   |   Abnormální parametry   |   Příčiny abnormalit
