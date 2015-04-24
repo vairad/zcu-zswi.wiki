@@ -17,4 +17,4 @@
  * [[Jak na issues|jak-na-issues]]
 * Aplikace
  * [[Brainstorming|brainstorming]]
- * [[(Ab)normální EKG|(ab)normalni-ekg]]
+ * [[(Ab)normální EKG|(ab)normální-ekg]]
