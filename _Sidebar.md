@@ -15,5 +15,5 @@
  * [Hodinovník](https://docs.google.com/spreadsheets/d/1VRU1-_2u72aNLpvvuy9QX2OPEDO9z0-umNYoPJxIfns/edit?usp=sharing)
  * [[Kontakty|Kontaktní-informace]]
  * [[Jak na issues|jak-na-issues]]
-* Ostatní
+* Aplikace
  * [[Brainstorming|brainstorming]]
