@@ -1,4 +1,14 @@
-#Modul PROMOTION
+#Úvodní okno
+| název komponenty | očekávaná akce | akceptování funkce| datum testu | testoval | odkaz na issue | 
+| ---------------- | -------------- | ----------------- | ----------- | -------- | ---------------|
+
+| tlačítko změnit workspace | folder chooser nastaví cestu ukládaných souborů  | Ano | 28.4.2015 | Vais      |                |
+
+| >>Soubor          |               |                   |             |          |                |
+| Zavřít           |                |    Ano            | 10.4.2015   | Vais     |                |
+| >>Zobrazit        |               |                   |             |          |                |
+
+#Hlavní okno
 
 | název komponenty | očekávaná akce | akceptování funkce| datum testu | testoval | odkaz na issue | 
 | ---------------- | -------------- | ----------------- | ----------- | -------- | ---------------|
