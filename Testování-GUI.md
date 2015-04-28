@@ -1,16 +1,15 @@
 #Úvodní okno
-| název komponenty | očekávaná akce | akceptování funkce| datum testu | testoval | odkaz na issue | 
+| název komponenty | očekávaná akce | akceptování funkce| datum testu | testoval |          issue | 
 | ---------------- | -------------- | ----------------- | ----------- | -------- | ---------------|
-
-| tlačítko změnit workspace | folder chooser nastaví cestu ukládaných souborů  | Ano | 28.4.2015 | Vais      |                |
-
-| >>Soubor          |               |                   |             |          |                |
-| Zavřít           |                |    Ano            | 10.4.2015   | Vais     |                |
-| >>Zobrazit        |               |                   |             |          |                |
+| tl. změnit workspace | folder chooser nastaví cestu ukládaných souborů|Ano (vylepšit) | 28.4.2015|Vais|[#59](../../issues/59)|
+| volba již vytvořeného uživatele | otevře metadata uživatele | Ano (vylepšit) | 28.4.2015 | Vais    | [#57](../../issues/57)  |
+| tl. vytvořit uživatele | vytvoří nového uživatele s danou kombinací senzorů | Ano | 28.4.2015 |Vais | |
+| tl. pokračuj bez přihlášení | otevře anonymní okno | Ano (vylepšit) |28.4.2015  |    Vais  | [#58](../../issues/58) |
+| Otazník na rámu okna |Zobrazí nápovědu k elementům | NE |28.4.2015  |    Vais  | [#56](../../issues/56) | 
 
 #Hlavní okno
 
-| název komponenty | očekávaná akce | akceptování funkce| datum testu | testoval | odkaz na issue | 
+| název komponenty | očekávaná akce | akceptování funkce| datum testu | testoval |          issue | 
 | ---------------- | -------------- | ----------------- | ----------- | -------- | ---------------|
 | >Menu             |               |                   |             |          |                |
 | >>Soubor          |               |                   |             |          |                |
