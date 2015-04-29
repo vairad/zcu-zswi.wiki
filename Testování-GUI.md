@@ -43,7 +43,7 @@
 | Jméno            |                |    Ano            | 28.4.2015   | Vais     |                |
 | Příjmení         |                |    Ano            | 28.4.2015   | Vais     |                |
 |Uživatelské jméno    |             |    Ano            | 28.4.2015   | Vais     |                |
-|Cesta k uložení dat  |             |                   |             |          |                |
+|Cesta k uložení dat  | zobrazí (nelze editovat) |    Ano | 28.4.2015 | Vais     |                |
 | >>Senzory         |               |                   |             |          |                |
 | EKG              |                |    Ano            | 28.4.2015   | Vais     |                |
 | Teplota          |                |    Ano            | 28.4.2015   | Vais     |                |
