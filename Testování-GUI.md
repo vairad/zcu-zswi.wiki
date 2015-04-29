@@ -13,29 +13,38 @@
 | ---------------- | -------------- | ----------------- | ----------- | -------- | ---------------|
 | >Menu             |               |                   |             |          |                |
 | >>Soubor          |               |                   |             |          |                |
-| Zavřít           |                |    Ano            | 10.4.2015   | Vais     |                |
+| Zavřít           |                |    Ano            | 28.4.2015   | Vais     |                |
+| Otevřít           |                |    Ano           | 29.4.2015   | Vais     |                |
+| >>Úpravy          |               |                   |             |          |                |
+| Vyčistit vše      |                |    Ano            | 28.4.2015   | Vais     |                |
 | >>Zobrazit        |               |                   |             |          |                |
-| EKG              |                |    Ano            | 10.4.2015   | Vais     |                |
-| Teplota          |                |    Ano            | 10.4.2015   | Vais     |                |
-| Poloha           |                |    Ano            | 10.4.2015   | Vais     |                |
-| Okysličení       |                |    Ano            | 10.4.2015   | Vais     |                |
-| GSR              |                |    Ano            | 10.4.2015   | Vais     |                |
-| Puls             |                |    Ano            | 10.4.2015   | Vais     |                |
+| EKG              |                |    Ano            | 28.4.2015   | Vais     |                |
+| Teplota          |                |    Ano            | 28.4.2015   | Vais     |                |
+| Poloha           |                |    Ano            | 28.4.2015   | Vais     |                |
+| Okysličení       |                |    Ano            | 28.4.2015   | Vais     |                |
+| GSR              |                |    Ano            | 28.4.2015   | Vais     |                |
+| Puls             |                |    Ano            | 28.4.2015   | Vais     |                |
 | >>Nastavení       |               |                   |             |          |                |
-| Uživatelské nastavení |           |    Ano            | 10.4.2015   | Vais     |                |
+| Uživatelské nastavení| otevře okno |    Ano            | 28.4.2015   | Vais     |                |
+| Změna uživatele   | otevře úvodní okno|    Ano            | 28.4.2015   | Vais     |                |
+
+
+#Uživatelské nastavení
+
+| Uživatelské nastavení |           |    Ano            | 28.4.2015   | Vais     |                |
 | >>Nápověda        |               |                   |             |          |                |
-| O Aplikaci       |                |    Ano            | 10.4.2015   | Vais     |                |
+| O Aplikaci       |                |    Ano            | 28.4.2015   | Vais     |                |
 | >Uživatelské nastavení |          |                   |             |          |                |
 | >>Hlavní |                        |                   |             |          |                |
-| Jméno            |                |    Ano            | 10.4.2015   | Vais     |                |
-| Příjmení         |                |    Ano            | 10.4.2015   | Vais     |                |
-|Uživatelské jméno    |             |                   |             |          |                |
+| Jméno            |                |    Ano            | 28.4.2015   | Vais     |                |
+| Příjmení         |                |    Ano            | 28.4.2015   | Vais     |                |
+|Uživatelské jméno    |             |    Ano            | 28.4.2015   | Vais     |                |
 |Cesta k uložení dat  |             |                   |             |          |                |
 | >>Senzory         |               |                   |             |          |                |
-| EKG              |                |    Ano            | 10.4.2015   | Vais     |                |
-| Teplota          |                |    Ano            | 10.4.2015   | Vais     |                |
-| Poloha           |                |    Ano            | 10.4.2015   | Vais     |                |
-| Okysličení       |                |    Ano            | 10.4.2015   | Vais     |                |
-| GSR              |                |    Ano            | 10.4.2015   | Vais     |                |
-| Puls             |                |    Ano            | 10.4.2015   | Vais     |                |
+| EKG              |                |    Ano            | 28.4.2015   | Vais     |                |
+| Teplota          |                |    Ano            | 28.4.2015   | Vais     |                |
+| Poloha           |                |    Ano            | 28.4.2015   | Vais     |                |
+| Okysličení       |                |    Ano            | 28.4.2015   | Vais     |                |
+| GSR              |                |    Ano            | 28.4.2015   | Vais     |                |
+| Puls             |                |    Ano            | 28.4.2015   | Vais     |                |
 | Ukládání dat        |             |                   |             |          |                |
