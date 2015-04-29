@@ -7,6 +7,7 @@
 | tl. pokračuj bez přihlášení | otevře anonymní okno | Ano (vylepšit) |28.4.2015  |    Vais  | [#58](../../issues/58) |
 | Otazník na rámu okna |Zobrazí nápovědu k elementům | NE |28.4.2015  |    Vais  | [#56](../../issues/56) | 
 
+
 #Hlavní okno
 
 | název komponenty | očekávaná akce | akceptování funkce| datum testu | testoval |          issue | 
@@ -27,10 +28,13 @@
 | >>Nastavení       |               |                   |             |          |                |
 | Uživatelské nastavení| otevře okno |    Ano            | 28.4.2015   | Vais     |                |
 | Změna uživatele   | otevře úvodní okno|    Ano            | 28.4.2015   | Vais     |                |
-
+| >>Nápověda       |               |                   |             |          |                |
+| O Aplikaci | zobrazí info o aplikaci |    Ano            | 28.4.2015   | Vais     |                |
 
 #Uživatelské nastavení
 
+| název komponenty | očekávaná akce | akceptování funkce| datum testu | testoval |          issue | 
+| ---------------- | -------------- | ----------------- | ----------- | -------- | ---------------|
 | Uživatelské nastavení |           |    Ano            | 28.4.2015   | Vais     |                |
 | >>Nápověda        |               |                   |             |          |                |
 | O Aplikaci       |                |    Ano            | 28.4.2015   | Vais     |                |
