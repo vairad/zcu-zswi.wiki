@@ -11,13 +11,13 @@
 * přepracovat ArduinoMiner
 * načítání dat k analýze
 
-GUI
+#GUI
 
 * načtení libovolně dlouhého záznamu
 * synchronizace času senzorů
 * ikony senzorů
 * grafický výstup analýzy (semafor/obrázek)
 
-Arduino
+#Arduino
 
 * ladění nové smyčky senzorů
