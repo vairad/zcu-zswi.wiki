@@ -15,7 +15,8 @@ Je třeba nejdříve nahrát funkčnost na desku, to se provede tak, že se ve v
 Pokud se mají měření přenášet pomocí kabelu, je třeba před nahráním kódu na desku zkontrolovat si, že je řádek, zeleně podtržený na předchozím obrázku, zakomentovaný (je zašedlý a na začátku jsou dvě lomítka).
 
 
-Po úspěšném nahrání kódu na desku by se měla ve spodní části okna měla objevit následující hláška:
+Po úspěšném nahrání kódu na desku by se měla ve spodní části okna měla objevit následující hláška: 
+
 ![Hláška potvrzující nahrání kódu](https://github.com/vairad/zcu-zswi/blob/master/resources/repo_img/arduino_ide_02.png)
 
 ### Bluetoothové rozhraní
